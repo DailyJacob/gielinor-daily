@@ -54,6 +54,12 @@ public class DailyPuzzle
 		this.tileOrder = Collections.unmodifiableList(tiles);
 	}
 
+	/** Changes if the content behind this day changes, e.g. after a plugin update. */
+	public String getPuzzleId()
+	{
+		return day + ":" + pixelItem.getId() + ":" + monster.getName() + ":" + tileOrder.get(0);
+	}
+
 	public static int dayNumber(Instant now)
 	{
 		LocalDate date = now.atZone(ZoneOffset.UTC).toLocalDate();

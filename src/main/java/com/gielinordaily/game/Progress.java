@@ -12,6 +12,8 @@ import lombok.Data;
 public class Progress
 {
 	private int day;
+	/** Identifies the puzzle these guesses were made on, so a content update can't mix them up. */
+	private String puzzleId;
 	private List<String> pixelGuesses = new ArrayList<>();
 	private List<List<Integer>> connectionGuesses = new ArrayList<>();
 	private List<String> monsterGuesses = new ArrayList<>();

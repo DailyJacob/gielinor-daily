@@ -140,6 +140,13 @@ public class GielinorDailyPanel extends PluginPanel
 	{
 		puzzle = new DailyPuzzle(data, day);
 		progress = store.loadProgress(day);
+		if (!puzzle.getPuzzleId().equals(progress.getPuzzleId()))
+		{
+			// Saved guesses were for a different version of today's puzzle; start the day fresh.
+			progress = new Progress();
+			progress.setDay(day);
+			progress.setPuzzleId(puzzle.getPuzzleId());
+		}
 		stats = store.loadStats();
 		pixel = new PixelGame(puzzle.getPixelItem(), progress.getPixelGuesses());
 		connections = new ConnectionsGame(puzzle.getBoard(), progress.getConnectionGuesses());
