@@ -12,7 +12,7 @@ final class Links
 	 * Your Buy Me a Coffee (or Ko-fi, etc.) page, e.g. "https://buymeacoffee.com/yourname".
 	 * Leave empty to hide the Support link.
 	 */
-	static final String SUPPORT = "";
+	static final String SUPPORT = "https://buymeacoffee.com/dailyjacob";
 
 	private Links()
 	{
