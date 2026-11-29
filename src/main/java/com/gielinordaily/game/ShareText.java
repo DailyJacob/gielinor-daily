@@ -16,6 +16,7 @@ public final class ShareText
 	{
 		StringBuilder sb = new StringBuilder();
 		sb.append("Gielinor Daily #").append(day)
+			.append(" | ").append(Score.of(pixel, connections, monster).getTotal()).append("/").append(Score.MAX)
 			.append(" | ").append(formatTime(activeMillis));
 		if (streak > 1)
 		{

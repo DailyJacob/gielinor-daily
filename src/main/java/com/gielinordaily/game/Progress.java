@@ -20,4 +20,6 @@ public class Progress
 	private long activeMillis;
 	/** Set once the finished day has been added to the streak. */
 	private boolean recorded;
+	/** True if today's score beat the previous best. */
+	private boolean newBest;
 }

@@ -91,8 +91,10 @@ public class GielinorDailyPlugin extends Plugin
 		remindedThisSession = true;
 		if (panel != null && !panel.isTodayFinished())
 		{
-			client.addChatMessage(ChatMessageType.GAMEMESSAGE, "",
-				"Gielinor Daily #" + panel.getDay() + " is ready. Open it from the sidebar.", null);
+			int streak = panel.getStreak();
+			String msg = "Gielinor Daily #" + panel.getDay() + " is ready. "
+				+ (streak > 0 ? "Keep your " + streak + "-day streak going!" : "Open it from the sidebar.");
+			client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", msg, null);
 		}
 	}
 

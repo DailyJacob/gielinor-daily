@@ -7,18 +7,24 @@ import com.gielinordaily.game.MonsterdleGame;
 import com.gielinordaily.game.PixelGame;
 import com.gielinordaily.game.Progress;
 import com.gielinordaily.game.SaveStore;
+import com.gielinordaily.game.Score;
 import com.gielinordaily.game.ShareText;
 import com.gielinordaily.game.Stats;
 import java.awt.BorderLayout;
 import java.awt.CardLayout;
 import java.awt.Color;
 import java.awt.Component;
+import java.awt.Cursor;
+import java.awt.FlowLayout;
 import java.awt.Dimension;
 import java.awt.GridLayout;
 import java.awt.Toolkit;
 import java.awt.datatransfer.StringSelection;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import java.time.Clock;
 import java.time.Duration;
+import java.util.function.Supplier;
 import javax.swing.BorderFactory;
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -29,6 +35,7 @@ import javax.swing.Timer;
 import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.ui.FontManager;
 import net.runelite.client.ui.PluginPanel;
+import net.runelite.client.util.LinkBrowser;
 
 public class GielinorDailyPanel extends PluginPanel
 {
@@ -42,6 +49,7 @@ public class GielinorDailyPanel extends PluginPanel
 
 	private final JLabel title = Widgets.label("", FontManager.getRunescapeBoldFont(), Palette.ACCENT);
 	private final JLabel info = Widgets.label("", FontManager.getRunescapeSmallFont(), Palette.MUTED);
+	private final JLabel streakBadge = Widgets.label("", FontManager.getRunescapeBoldFont(), Palette.ACCENT);
 	private final JButton[] tabs = new JButton[TAB_NAMES.length];
 	private final CardLayout cardLayout = new CardLayout();
 	private final JPanel cards = new JPanel(cardLayout);
@@ -56,6 +64,7 @@ public class GielinorDailyPanel extends PluginPanel
 	private boolean active;
 	private long activeSince;
 	private volatile boolean todayFinished;
+	private volatile int streakNow;
 	private JPanel results;
 
 	public GielinorDailyPanel(PuzzleData data, SaveStore store, Assets assets, Clock clock)
@@ -72,7 +81,12 @@ public class GielinorDailyPanel extends PluginPanel
 		JPanel header = new JPanel();
 		header.setLayout(new BoxLayout(header, BoxLayout.Y_AXIS));
 		header.setOpaque(false);
-		header.add(title);
+		JPanel titleRow = new JPanel(new BorderLayout());
+		titleRow.setOpaque(false);
+		titleRow.setAlignmentX(Component.LEFT_ALIGNMENT);
+		titleRow.add(title, BorderLayout.WEST);
+		titleRow.add(streakBadge, BorderLayout.EAST);
+		header.add(titleRow);
 		header.add(Box.createVerticalStrut(2));
 		header.add(info);
 		header.add(Box.createVerticalStrut(8));
@@ -95,6 +109,7 @@ public class GielinorDailyPanel extends PluginPanel
 		cards.setOpaque(false);
 		add(header, BorderLayout.NORTH);
 		add(cards, BorderLayout.CENTER);
+		add(footer(), BorderLayout.SOUTH);
 
 		ticker = new Timer(1000, e -> tick());
 		loadDay(DailyPuzzle.dayNumber(clock.instant()));
@@ -109,6 +124,12 @@ public class GielinorDailyPanel extends PluginPanel
 	public int getDay()
 	{
 		return puzzle.getDay();
+	}
+
+	/** Safe to call from any thread. */
+	public int getStreak()
+	{
+		return streakNow;
 	}
 
 	public void shutdown()
@@ -230,7 +251,8 @@ public class GielinorDailyPanel extends PluginPanel
 		boolean stageJustEnded = stageFinished(currentTab) && currentTab < 3;
 		if (allFinished() && !progress.isRecorded())
 		{
-			stats.recordCompletion(progress.getDay());
+			int score = Score.of(pixel, connections, monster).getTotal();
+			progress.setNewBest(stats.recordCompletion(progress.getDay(), score, progress.getActiveMillis()));
 			progress.setRecorded(true);
 			store.saveStats(stats);
 		}
@@ -303,7 +325,10 @@ public class GielinorDailyPanel extends PluginPanel
 		Duration next = DailyPuzzle.untilNextPuzzle(clock.instant());
 		String nextText = "next in " + next.toHours() + "h " + (next.toMinutes() % 60) + "m";
 		int streak = stats.currentStreak(today);
-		info.setText(ShareText.formatTime(shownMillis) + "  |  streak " + streak + "  |  " + nextText);
+		streakNow = streak;
+		streakBadge.setText(streak > 0 ? streak + "-day streak" : "");
+		streakBadge.setToolTipText(streak > 0 && !allFinished() ? "Finish today's puzzle to keep it going" : null);
+		info.setText(ShareText.formatTime(shownMillis) + "  |  " + nextText);
 	}
 
 	private void buildResults()
@@ -313,16 +338,32 @@ public class GielinorDailyPanel extends PluginPanel
 		{
 			return;
 		}
+		Score score = Score.of(pixel, connections, monster);
 		JPanel p = new JPanel();
 		p.setLayout(new BoxLayout(p, BoxLayout.Y_AXIS));
 		p.setOpaque(false);
 
-		p.add(Widgets.label("Today's results", FontManager.getRunescapeBoldFont(), Palette.TEXT));
+		JPanel scoreRow = new JPanel(new BorderLayout());
+		scoreRow.setOpaque(false);
+		scoreRow.setAlignmentX(Component.LEFT_ALIGNMENT);
+		scoreRow.setMaximumSize(new Dimension(Integer.MAX_VALUE, 30));
+		JLabel big = Widgets.label(score.getTotal() + " / " + Score.MAX, FontManager.getRunescapeBoldFont().deriveFont(24f), Color.WHITE);
+		scoreRow.add(big, BorderLayout.WEST);
+		if (progress.isNewBest())
+		{
+			scoreRow.add(Widgets.label("New best!", FontManager.getRunescapeBoldFont(), Palette.ACCENT), BorderLayout.EAST);
+		}
+		else if (score.getTotal() == Score.MAX)
+		{
+			scoreRow.add(Widgets.label("Perfect!", FontManager.getRunescapeBoldFont(), Palette.ACCENT), BorderLayout.EAST);
+		}
+		p.add(scoreRow);
 		p.add(Box.createVerticalStrut(6));
-		p.add(resultLine("Item", pixel.isSolved(), pixel.getAnswer().getName()));
-		p.add(resultLine("Connections", connections.isSolved(),
-			connections.isSolved() ? mistakesText(connections.mistakes()) : "4 mistakes"));
-		p.add(resultLine("Monster", monster.isSolved(), monster.getAnswer().getName()));
+
+		p.add(resultLine("Item", pixel.isSolved(), pixel.getAnswer().getName(), score.getPixel(), Score.PIXEL_MAX));
+		p.add(resultLine("Connect", connections.isSolved(), mistakesText(connections.mistakes()),
+			score.getConnections(), Score.CONNECTIONS_MAX));
+		p.add(resultLine("Monster", monster.isSolved(), monster.getAnswer().getName(), score.getMonster(), Score.MONSTER_MAX));
 		p.add(Box.createVerticalStrut(10));
 
 		String share = ShareText.build(progress.getDay(), progress.getActiveMillis(),
@@ -341,11 +382,79 @@ public class GielinorDailyPanel extends PluginPanel
 		p.add(copy);
 		p.add(Box.createVerticalStrut(12));
 
-		p.add(Widgets.label("Played " + stats.getPlayed() + "  |  best streak " + stats.getMaxStreak(),
-			FontManager.getRunescapeSmallFont(), Palette.MUTED));
-		p.add(Widgets.wrapped("Come back after 00:00 UTC for a new puzzle.", Palette.MUTED));
+		p.add(Widgets.label("Your stats", FontManager.getRunescapeBoldFont(), Palette.TEXT));
+		p.add(Box.createVerticalStrut(4));
+		JPanel tiles = new JPanel(new GridLayout(2, 3, 3, 3));
+		tiles.setOpaque(false);
+		tiles.setAlignmentX(Component.LEFT_ALIGNMENT);
+		tiles.setMaximumSize(new Dimension(Integer.MAX_VALUE, 84));
+		tiles.add(tile(String.valueOf(stats.currentStreak(progress.getDay())), "Streak"));
+		tiles.add(tile(String.valueOf(stats.getMaxStreak()), "Best streak"));
+		tiles.add(tile(String.valueOf(stats.getPlayed()), "Played"));
+		tiles.add(tile(String.valueOf(stats.getBestScore()), "Best score"));
+		tiles.add(tile(String.valueOf(stats.averageScore()), "Average"));
+		tiles.add(tile(stats.getBestTimeMillis() > 0 ? ShareText.formatTime(stats.getBestTimeMillis()) : "-", "Fastest"));
+		p.add(tiles);
+		p.add(Box.createVerticalStrut(8));
+		p.add(Widgets.wrapped("Come back after 00:00 UTC for a new puzzle. Miss a day and your streak resets.", Palette.MUTED));
 		results.add(p, BorderLayout.NORTH);
 		results.revalidate();
+	}
+
+	private static JPanel tile(String value, String label)
+	{
+		JPanel t = new JPanel(new BorderLayout());
+		t.setBackground(Palette.CARD);
+		t.setBorder(BorderFactory.createEmptyBorder(4, 2, 4, 2));
+		JLabel v = Widgets.label(value, FontManager.getRunescapeBoldFont(), Color.WHITE);
+		v.setHorizontalAlignment(JLabel.CENTER);
+		JLabel l = Widgets.label(label, FontManager.getRunescapeSmallFont(), Palette.MUTED);
+		l.setHorizontalAlignment(JLabel.CENTER);
+		t.add(v, BorderLayout.CENTER);
+		t.add(l, BorderLayout.SOUTH);
+		return t;
+	}
+
+	private JPanel footer()
+	{
+		JPanel f = new JPanel(new FlowLayout(FlowLayout.CENTER, 10, 0));
+		f.setOpaque(false);
+		f.setBorder(BorderFactory.createEmptyBorder(14, 0, 0, 0));
+		f.add(link("Report a bug", () -> Links.bugReport(puzzle.getDay())));
+		f.add(link("Feedback", Links::feedback));
+		if (!Links.SUPPORT.isEmpty())
+		{
+			f.add(link("Support", () -> Links.SUPPORT));
+		}
+		return f;
+	}
+
+	private static JLabel link(String text, Supplier<String> url)
+	{
+		JLabel l = Widgets.label(text, FontManager.getRunescapeSmallFont(), Palette.MUTED);
+		l.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+		l.setToolTipText("Opens in your browser");
+		l.addMouseListener(new MouseAdapter()
+		{
+			@Override
+			public void mouseClicked(MouseEvent e)
+			{
+				LinkBrowser.browse(url.get());
+			}
+
+			@Override
+			public void mouseEntered(MouseEvent e)
+			{
+				l.setForeground(Palette.ACCENT);
+			}
+
+			@Override
+			public void mouseExited(MouseEvent e)
+			{
+				l.setForeground(Palette.MUTED);
+			}
+		});
+		return l;
 	}
 
 	private static String mistakesText(int n)
@@ -353,17 +462,22 @@ public class GielinorDailyPanel extends PluginPanel
 		return n == 0 ? "no mistakes" : n + (n == 1 ? " mistake" : " mistakes");
 	}
 
-	private static JPanel resultLine(String stage, boolean won, String detail)
+	private static JPanel resultLine(String stage, boolean won, String detail, int points, int max)
 	{
 		JPanel row = new JPanel(new BorderLayout(6, 0));
 		row.setOpaque(false);
 		row.setAlignmentX(Component.LEFT_ALIGNMENT);
 		row.setMaximumSize(new Dimension(Integer.MAX_VALUE, 18));
+		row.setToolTipText(detail);
 		JLabel left = Widgets.label(stage, FontManager.getRunescapeSmallFont(), Palette.TEXT);
-		JLabel right = Widgets.label((won ? "Solved, " : "Missed, ") + detail, FontManager.getRunescapeSmallFont(),
-			won ? Palette.EXACT.brighter() : Palette.ACCENT);
+		String shown = detail.length() > 18 ? detail.substring(0, 17) + ".." : detail;
+		JLabel mid = Widgets.label(shown, FontManager.getRunescapeSmallFont(), won ? Palette.EXACT.brighter() : Palette.ACCENT);
+		JLabel right = Widgets.label(points + "/" + max, FontManager.getRunescapeSmallFont(), Color.WHITE);
+		left.setPreferredSize(new Dimension(52, 16));
 		row.add(left, BorderLayout.WEST);
+		row.add(mid, BorderLayout.CENTER);
 		row.add(right, BorderLayout.EAST);
 		return row;
 	}
+
 }

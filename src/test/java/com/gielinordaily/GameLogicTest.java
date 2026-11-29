@@ -7,6 +7,7 @@ import com.gielinordaily.game.ConnectionsGame;
 import com.gielinordaily.game.DailyPuzzle;
 import com.gielinordaily.game.MonsterdleGame;
 import com.gielinordaily.game.PixelGame;
+import com.gielinordaily.game.Score;
 import com.gielinordaily.game.ShareText;
 import com.gielinordaily.game.Stats;
 import com.google.gson.Gson;
@@ -175,18 +176,48 @@ public class GameLogicTest
 	}
 
 	@Test
+	public void scoring()
+	{
+		DailyPuzzle p = new DailyPuzzle(DATA, 3);
+		PixelGame pixel = new PixelGame(p.getPixelItem(), new ArrayList<>());
+		pixel.guess(p.getPixelItem().getName());
+		ConnectionsGame conn = new ConnectionsGame(p.getBoard(), new ArrayList<>());
+		for (Board.Group g : p.getBoard().getGroups())
+		{
+			conn.submit(ids(g));
+		}
+		MonsterdleGame mon = new MonsterdleGame(p.getMonster(), DATA.getMonsters(), new ArrayList<>());
+		mon.guess(p.getMonster().getName());
+		assertEquals(100, Score.of(pixel, conn, mon).getTotal());
+
+		MonsterdleGame missed = new MonsterdleGame(p.getMonster(), DATA.getMonsters(), new ArrayList<>());
+		for (Monster m : DATA.getMonsters())
+		{
+			if (!missed.isFinished() && !m.getName().equals(p.getMonster().getName()))
+			{
+				missed.guess(m.getName());
+			}
+		}
+		assertEquals(70, Score.of(pixel, conn, missed).getTotal());
+	}
+
+	@Test
 	public void streaks()
 	{
 		Stats s = new Stats();
-		s.recordCompletion(5);
-		s.recordCompletion(6);
-		s.recordCompletion(6);
+		assertFalse(s.recordCompletion(5, 60, 300_000));
+		assertTrue(s.recordCompletion(6, 80, 200_000));
+		assertFalse(s.recordCompletion(6, 100, 100_000));
 		assertEquals(2, s.getStreak());
 		assertEquals(2, s.currentStreak(7));
 		assertEquals(0, s.currentStreak(8));
-		s.recordCompletion(9);
+		assertFalse(s.recordCompletion(9, 70, 400_000));
 		assertEquals(1, s.getStreak());
 		assertEquals(2, s.getMaxStreak());
+		assertEquals(80, s.getBestScore());
+		assertEquals(70, s.averageScore());
+		assertEquals(200_000, s.getBestTimeMillis());
+		assertEquals(3, s.getPlayed());
 	}
 
 	@Test
@@ -203,7 +234,7 @@ public class GameLogicTest
 		mon.guess(p.getMonster().getName());
 		String text = ShareText.build(3, 125_000, 4, pixel, conn, mon);
 		assertNotNull(text);
-		assertTrue(text, text.startsWith("Gielinor Daily #3 | 2:05 | 🔥4"));
+		assertTrue(text, text.startsWith("Gielinor Daily #3 | 94/100 | 2:05 | 🔥4"));
 		assertTrue(text, text.contains("🟥🟩 2/5"));
 		assertTrue(text, text.contains("🟨🟩🟦🟪 perfect"));
 		assertTrue(text, text.contains("🟩 1/8"));
