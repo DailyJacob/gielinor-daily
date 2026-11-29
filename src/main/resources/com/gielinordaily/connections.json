@@ -3770,5 +3770,741 @@
     ]
    }
   ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Abyssal ___",
+    "level": 0,
+    "items": [
+     {
+      "id": 25775,
+      "name": "Abyssal ashes"
+     },
+     {
+      "id": 26822,
+      "name": "Abyssal lantern"
+     },
+     {
+      "id": 26813,
+      "name": "Abyssal needle"
+     },
+     {
+      "id": 13508,
+      "name": "Ensouled abyssal head"
+     }
+    ]
+   },
+   {
+    "title": "God Wars uniques",
+    "level": 1,
+    "items": [
+     {
+      "id": 11834,
+      "name": "Bandos tassets"
+     },
+     {
+      "id": 11826,
+      "name": "Armadyl helmet"
+     },
+     {
+      "id": 11787,
+      "name": "Steam battlestaff"
+     },
+     {
+      "id": 13256,
+      "name": "Saradomin's light"
+     }
+    ]
+   },
+   {
+    "title": "Weapons that need level 70",
+    "level": 2,
+    "items": [
+     {
+      "id": 4151,
+      "name": "Abyssal whip"
+     },
+     {
+      "id": 11838,
+      "name": "Saradomin sword"
+     },
+     {
+      "id": 11824,
+      "name": "Zamorakian spear"
+     },
+     {
+      "id": 11785,
+      "name": "Armadyl crossbow"
+     }
+    ]
+   },
+   {
+    "title": "Hides a body part",
+    "level": 3,
+    "items": [
+     {
+      "id": 263,
+      "name": "Kwuarm"
+     },
+     {
+      "id": 261,
+      "name": "Avantoe"
+     },
+     {
+      "id": 4726,
+      "name": "Guthan's warspear"
+     },
+     {
+      "id": 557,
+      "name": "Earth rune"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Spun on a spinning wheel",
+    "level": 0,
+    "items": [
+     {
+      "id": 1737,
+      "name": "Wool"
+     },
+     {
+      "id": 1779,
+      "name": "Flax"
+     },
+     {
+      "id": 9436,
+      "name": "Sinew"
+     },
+     {
+      "id": 6051,
+      "name": "Magic roots"
+     }
+    ]
+   },
+   {
+    "title": "Fruit",
+    "level": 1,
+    "items": [
+     {
+      "id": 1963,
+      "name": "Banana"
+     },
+     {
+      "id": 2114,
+      "name": "Pineapple"
+     },
+     {
+      "id": 5504,
+      "name": "Strawberry"
+     },
+     {
+      "id": 5974,
+      "name": "Coconut"
+     }
+    ]
+   },
+   {
+    "title": "Gems",
+    "level": 2,
+    "items": [
+     {
+      "id": 1601,
+      "name": "Diamond"
+     },
+     {
+      "id": 1615,
+      "name": "Dragonstone"
+     },
+     {
+      "id": 19493,
+      "name": "Zenyte"
+     },
+     {
+      "id": 1609,
+      "name": "Opal"
+     }
+    ]
+   },
+   {
+    "title": "Also a colour",
+    "level": 3,
+    "items": [
+     {
+      "id": 2108,
+      "name": "Orange"
+     },
+     {
+      "id": 2120,
+      "name": "Lime"
+     },
+     {
+      "id": 1611,
+      "name": "Jade"
+     },
+     {
+      "id": 21347,
+      "name": "Amethyst"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Rings",
+    "level": 0,
+    "items": [
+     {
+      "id": 6737,
+      "name": "Berserker ring"
+     },
+     {
+      "id": 19550,
+      "name": "Ring of suffering"
+     },
+     {
+      "id": 2572,
+      "name": "Ring of wealth"
+     },
+     {
+      "id": 25975,
+      "name": "Lightbearer"
+     }
+    ]
+   },
+   {
+    "title": "Hats",
+    "level": 1,
+    "items": [
+     {
+      "id": 1017,
+      "name": "Wizard hat"
+     },
+     {
+      "id": 1050,
+      "name": "Santa hat"
+     },
+     {
+      "id": 12540,
+      "name": "Deerstalker"
+     },
+     {
+      "id": 1167,
+      "name": "Leather cowl"
+     }
+    ]
+   },
+   {
+    "title": "Light sources",
+    "level": 2,
+    "items": [
+     {
+      "id": 4529,
+      "name": "Candle lantern"
+     },
+     {
+      "id": 4548,
+      "name": "Bullseye lantern"
+     },
+     {
+      "id": 594,
+      "name": "Lit torch"
+     },
+     {
+      "id": 4522,
+      "name": "Oil lamp"
+     }
+    ]
+   },
+   {
+    "title": "Hides an animal",
+    "level": 3,
+    "items": [
+     {
+      "id": 22299,
+      "name": "Ancient medallion"
+     },
+     {
+      "id": 5329,
+      "name": "Secateurs"
+     },
+     {
+      "id": 1923,
+      "name": "Bowl"
+     },
+     {
+      "id": 3144,
+      "name": "Cooked karambwan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Logs",
+    "level": 0,
+    "items": [
+     {
+      "id": 1521,
+      "name": "Oak logs"
+     },
+     {
+      "id": 1515,
+      "name": "Yew logs"
+     },
+     {
+      "id": 1513,
+      "name": "Magic logs"
+     },
+     {
+      "id": 19669,
+      "name": "Redwood logs"
+     }
+    ]
+   },
+   {
+    "title": "Herbs",
+    "level": 1,
+    "items": [
+     {
+      "id": 257,
+      "name": "Ranarr weed"
+     },
+     {
+      "id": 3000,
+      "name": "Snapdragon"
+     },
+     {
+      "id": 269,
+      "name": "Torstol"
+     },
+     {
+      "id": 259,
+      "name": "Irit leaf"
+     }
+    ]
+   },
+   {
+    "title": "Grown in a flower patch",
+    "level": 2,
+    "items": [
+     {
+      "id": 6014,
+      "name": "Rosemary"
+     },
+     {
+      "id": 6012,
+      "name": "Nasturtiums"
+     },
+     {
+      "id": 225,
+      "name": "Limpwurt root"
+     },
+     {
+      "id": 22932,
+      "name": "White lily"
+     }
+    ]
+   },
+   {
+    "title": "Hides a metal",
+    "level": 3,
+    "items": [
+     {
+      "id": 32907,
+      "name": "Ironwood logs"
+     },
+     {
+      "id": 265,
+      "name": "Cadantine"
+     },
+     {
+      "id": 6010,
+      "name": "Marigolds"
+     },
+     {
+      "id": 12927,
+      "name": "Serpentine visage"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Fish",
+    "level": 0,
+    "items": [
+     {
+      "id": 385,
+      "name": "Shark"
+     },
+     {
+      "id": 379,
+      "name": "Lobster"
+     },
+     {
+      "id": 7946,
+      "name": "Monkfish"
+     },
+     {
+      "id": 13441,
+      "name": "Anglerfish"
+     }
+    ]
+   },
+   {
+    "title": "Herblore secondaries",
+    "level": 1,
+    "items": [
+     {
+      "id": 231,
+      "name": "Snape grass"
+     },
+     {
+      "id": 225,
+      "name": "Limpwurt root"
+     },
+     {
+      "id": 239,
+      "name": "White berries"
+     },
+     {
+      "id": 223,
+      "name": "Red spiders' eggs"
+     }
+    ]
+   },
+   {
+    "title": "Bows",
+    "level": 2,
+    "items": [
+     {
+      "id": 861,
+      "name": "Magic shortbow"
+     },
+     {
+      "id": 843,
+      "name": "Oak shortbow"
+     },
+     {
+      "id": 847,
+      "name": "Willow longbow"
+     },
+     {
+      "id": 20997,
+      "name": "Twisted bow"
+     }
+    ]
+   },
+   {
+    "title": "First word sounds like a letter",
+    "level": 3,
+    "items": [
+     {
+      "id": 855,
+      "name": "Yew longbow"
+     },
+     {
+      "id": 221,
+      "name": "Eye of newt"
+     },
+     {
+      "id": 397,
+      "name": "Sea turtle"
+     },
+     {
+      "id": 7738,
+      "name": "Tea leaves"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Abyssal weapons and ashes",
+    "level": 0,
+    "items": [
+     {
+      "id": 4151,
+      "name": "Abyssal whip"
+     },
+     {
+      "id": 13265,
+      "name": "Abyssal dagger"
+     },
+     {
+      "id": 13263,
+      "name": "Abyssal bludgeon"
+     },
+     {
+      "id": 25775,
+      "name": "Abyssal ashes"
+     }
+    ]
+   },
+   {
+    "title": "Kitchen tools you can fight with",
+    "level": 1,
+    "items": [
+     {
+      "id": 7445,
+      "name": "Rolling pin"
+     },
+     {
+      "id": 7441,
+      "name": "Frying pan"
+     },
+     {
+      "id": 7433,
+      "name": "Wooden spoon"
+     },
+     {
+      "id": 7451,
+      "name": "Cleaver"
+     }
+    ]
+   },
+   {
+    "title": "Crafting materials",
+    "level": 2,
+    "items": [
+     {
+      "id": 1761,
+      "name": "Soft clay"
+     },
+     {
+      "id": 1741,
+      "name": "Leather"
+     },
+     {
+      "id": 1759,
+      "name": "Ball of wool"
+     },
+     {
+      "id": 1777,
+      "name": "Bow string"
+     }
+    ]
+   },
+   {
+    "title": "Hides the word TEN",
+    "level": 3,
+    "items": [
+     {
+      "id": 7449,
+      "name": "Meat tenderiser"
+     },
+     {
+      "id": 12006,
+      "name": "Abyssal tentacle"
+     },
+     {
+      "id": 1775,
+      "name": "Molten glass"
+     },
+     {
+      "id": 12004,
+      "name": "Kraken tentacle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Capes",
+    "level": 0,
+    "items": [
+     {
+      "id": 6570,
+      "name": "Fire cape"
+     },
+     {
+      "id": 22114,
+      "name": "Mythical cape"
+     },
+     {
+      "id": 13280,
+      "name": "Max cape"
+     },
+     {
+      "id": 2413,
+      "name": "Guthix cape"
+     }
+    ]
+   },
+   {
+    "title": "Shields",
+    "level": 1,
+    "items": [
+     {
+      "id": 11284,
+      "name": "Dragonfire shield"
+     },
+     {
+      "id": 23991,
+      "name": "Crystal shield"
+     },
+     {
+      "id": 1201,
+      "name": "Rune kiteshield"
+     },
+     {
+      "id": 12817,
+      "name": "Elysian spirit shield"
+     }
+    ]
+   },
+   {
+    "title": "Worn in the cape slot, but not a cape",
+    "level": 2,
+    "items": [
+     {
+      "id": 10499,
+      "name": "Ava's accumulator"
+     },
+     {
+      "id": 13124,
+      "name": "Ardougne cloak 4"
+     },
+     {
+      "id": 28951,
+      "name": "Dizana's quiver"
+     },
+     {
+      "id": 6111,
+      "name": "Ghostly cloak"
+     }
+    ]
+   },
+   {
+    "title": "Worn in the shield slot, but not a shield",
+    "level": 3,
+    "items": [
+     {
+      "id": 3840,
+      "name": "Holy book"
+     },
+     {
+      "id": 20714,
+      "name": "Tome of Fire"
+     },
+     {
+      "id": 12954,
+      "name": "Dragon defender"
+     },
+     {
+      "id": 25818,
+      "name": "Book of the Dead"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Fish",
+    "level": 0,
+    "items": [
+     {
+      "id": 385,
+      "name": "Shark"
+     },
+     {
+      "id": 373,
+      "name": "Swordfish"
+     },
+     {
+      "id": 7946,
+      "name": "Monkfish"
+     },
+     {
+      "id": 379,
+      "name": "Lobster"
+     }
+    ]
+   },
+   {
+    "title": "Herbs",
+    "level": 1,
+    "items": [
+     {
+      "id": 249,
+      "name": "Guam leaf"
+     },
+     {
+      "id": 253,
+      "name": "Tarromin"
+     },
+     {
+      "id": 255,
+      "name": "Harralander"
+     },
+     {
+      "id": 263,
+      "name": "Kwuarm"
+     }
+    ]
+   },
+   {
+    "title": "Construction materials",
+    "level": 2,
+    "items": [
+     {
+      "id": 3420,
+      "name": "Limestone brick"
+     },
+     {
+      "id": 8784,
+      "name": "Gold leaf"
+     },
+     {
+      "id": 8788,
+      "name": "Magic stone"
+     },
+     {
+      "id": 8782,
+      "name": "Mahogany plank"
+     }
+    ]
+   },
+   {
+    "title": "Starts with MAR",
+    "level": 3,
+    "items": [
+     {
+      "id": 6010,
+      "name": "Marigolds"
+     },
+     {
+      "id": 32352,
+      "name": "Marlin"
+     },
+     {
+      "id": 8786,
+      "name": "Marble block"
+     },
+     {
+      "id": 251,
+      "name": "Marrentill"
+     }
+    ]
+   }
+  ]
  }
 ]

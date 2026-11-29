@@ -8,6 +8,15 @@
 #     If you make a typo, build_data.py tells you and suggests the right name.
 #   - Lines starting with # are ignored.
 #
+# What makes a good board (NYT style):
+#   - Don't make it a list of four obvious sets. Plant a decoy: at least one group should
+#     have a fifth item that looks like it belongs but is needed somewhere else.
+#   - Purple (last) should be wordplay or a sideways fact: "hides an animal", "starts
+#     with MAR", "worn in the cape slot but isn't a cape", "first word sounds like a letter".
+#   - Check that only ONE way of sorting the 16 items works. If an item fits two groups,
+#     the other group must have no other way to make four.
+#   - Facts must be true. Hidden-word groups should be checked against the item list.
+#
 # IMPORTANT: always add new boards at the END of this file. Day N plays board N,
 # so inserting boards in the middle would change puzzles people already have.
 # After editing, run:  python3 tools/build_data.py
@@ -216,3 +225,43 @@ Gnome cocktails: Fruit blast, Pineapple punch, Wizard blizzard, Drunk dragon
 Gnome battas: Fruit batta, Toad batta, Worm batta, Cheese+tom batta
 Gnome crunchies: Toad crunchies, Spicy crunchies, Worm crunchies, Chocchip crunchies
 Gnome cooking ingredients: Gnome spice, Equa leaves, Gianne dough, Gnomebowl mould
+
+Abyssal ___: Abyssal ashes, Abyssal lantern, Abyssal needle, Ensouled abyssal head
+God Wars uniques: Bandos tassets, Armadyl helmet, Steam battlestaff, Saradomin's light
+Weapons that need level 70: Abyssal whip, Saradomin sword, Zamorakian spear, Armadyl crossbow
+Hides a body part: Kwuarm, Avantoe, Guthan's warspear, Earth rune
+
+Spun on a spinning wheel: Wool, Flax, Sinew, Magic roots
+Fruit: Banana, Pineapple, Strawberry, Coconut
+Gems: Diamond, Dragonstone, Zenyte, Opal
+Also a colour: Orange, Lime, Jade, Amethyst
+
+Rings: Berserker ring, Ring of suffering, Ring of wealth, Lightbearer
+Hats: Wizard hat, Santa hat, Deerstalker, Leather cowl
+Light sources: Candle lantern, Bullseye lantern, Lit torch, Oil lamp
+Hides an animal: Ancient medallion, Secateurs, Bowl, Cooked karambwan
+
+Logs: Oak logs, Yew logs, Magic logs, Redwood logs
+Herbs: Ranarr weed, Snapdragon, Torstol, Irit leaf
+Grown in a flower patch: Rosemary, Nasturtiums, Limpwurt root, White lily
+Hides a metal: Ironwood logs, Cadantine, Marigolds, Serpentine visage
+
+Fish: Shark, Lobster, Monkfish, Anglerfish
+Herblore secondaries: Snape grass, Limpwurt root, White berries, Red spiders' eggs
+Bows: Magic shortbow, Oak shortbow, Willow longbow, Twisted bow
+First word sounds like a letter: Yew longbow, Eye of newt, Sea turtle, Tea leaves
+
+Abyssal weapons and ashes: Abyssal whip, Abyssal dagger, Abyssal bludgeon, Abyssal ashes
+Kitchen tools you can fight with: Rolling pin, Frying pan, Wooden spoon, Cleaver
+Crafting materials: Soft clay, Leather, Ball of wool, Bow string
+Hides the word TEN: Meat tenderiser, Abyssal tentacle, Molten glass, Kraken tentacle
+
+Capes: Fire cape, Mythical cape, Max cape, Guthix cape
+Shields: Dragonfire shield, Crystal shield, Rune kiteshield, Elysian spirit shield
+Worn in the cape slot, but not a cape: Ava's accumulator, Ardougne cloak 4, Dizana's quiver, Ghostly cloak
+Worn in the shield slot, but not a shield: Holy book, Tome of fire, Dragon defender, Book of the dead
+
+Fish: Shark, Swordfish, Monkfish, Lobster
+Herbs: Guam leaf, Tarromin, Harralander, Kwuarm
+Construction materials: Limestone brick, Gold leaf, Magic stone, Mahogany plank
+Starts with MAR: Marigolds, Marlin, Marble block, Marrentill
