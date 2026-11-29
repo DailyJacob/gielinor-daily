@@ -1,0 +1,163 @@
+# Gielinor Daily: Connections boards
+#
+# How to write a board:
+#   - One group per line:   Group title: Item, Item, Item, Item
+#   - Four groups per board, easiest first (yellow, green, blue, purple).
+#   - Leave a blank line between boards.
+#   - Item names must match the OSRS Wiki name. Capitals don't matter.
+#     If you make a typo, build_data.py tells you and suggests the right name.
+#   - Lines starting with # are ignored.
+#
+# IMPORTANT: always add new boards at the END of this file. Day N plays board N,
+# so inserting boards in the middle would change puzzles people already have.
+# After editing, run:  python3 tools/build_data.py
+
+Slayer equipment: Earmuffs, Nose peg, Facemask, Spiny helmet
+Dagannoth Kings rings: Berserker ring, Archers ring, Seers ring, Warrior ring
+Fishing tools: Lobster pot, Harpoon, Small fishing net, Fly fishing rod
+Hides a body part: Abyssal whip, Chinchompa, Armadyl godsword, Cape of Legends
+
+Logs: Oak logs, Willow logs, Yew logs, Magic logs
+Spirit shields: Arcane spirit shield, Spectral spirit shield, Elysian spirit shield, Blessed spirit shield
+Bows: Magic shortbow, Yew longbow, Dark bow, Oak shortbow
+Chambers of Xeric uniques: Twisted bow, Kodai insignia, Elder maul, Dexterous prayer scroll
+
+Runes: Nature rune, Law rune, Death rune, Blood rune
+Cut gems: Sapphire, Emerald, Ruby, Diamond
+Teleport jewellery: Ring of dueling(8), Games necklace(8), Amulet of glory(6), Skills necklace(6)
+Enchanted bolts: Ruby bolts (e), Diamond bolts (e), Dragonstone bolts (e), Onyx bolts (e)
+
+Potions: Prayer potion(4), Super restore(4), Saradomin brew(4), Stamina potion(4)
+Herblore secondaries: Snape grass, Eye of newt, Limpwurt root, Red spiders' eggs
+Bones: Dragon bones, Big bones, Wyvern bones, Dagannoth bones
+Zulrah drops: Zulrah's scales, Tanzanite fang, Magic fang, Serpentine visage
+
+Dragon weapons: Dragon scimitar, Dragon dagger, Dragon longsword, Dragon battleaxe
+Boots: Dragon boots, Primordial boots, Pegasian boots, Eternal boots
+Cerberus uniques: Primordial crystal, Pegasian crystal, Eternal crystal, Smouldering stone
+Specs that lower Defence: Dragon warhammer, Bandos godsword, Arclight, Elder maul
+
+Cooked fish: Shark, Lobster, Swordfish, Monkfish
+Pizzas: Plain pizza, Meat pizza, Anchovy pizza, Pineapple pizza
+Cooking ingredients: Pot of flour, Bucket of milk, Egg, Tomato
+Pub drinks: Asgarnian ale, Dwarven stout, Wizard's mind bomb, Karamjan rum
+
+Ores: Iron ore, Coal, Mithril ore, Runite ore
+Bars: Steel bar, Gold bar, Adamantite bar, Bronze bar
+Blast Furnace gear: Ice gloves, Coal bag, Goldsmith gauntlets, Stamina potion(4)
+Pickaxes: Bronze pickaxe, Rune pickaxe, Dragon pickaxe, 3rd age pickaxe
+
+Partyhats: Blue partyhat, Green partyhat, White partyhat, Purple partyhat
+Holiday items: Santa hat, Christmas cracker, Pumpkin, Easter egg
+Clue scroll rewards: Ranger boots, Robin hood hat, Holy sandals, Wizard boots
+Red things: Red halloween mask, Red topaz, Redberries, Red spiders' eggs
+
+Barrows weapons: Ahrim's staff, Dharok's greataxe, Guthan's warspear, Verac's flail
+Theatre of Blood uniques: Ghrazi rapier, Avernic defender hilt, Justiciar faceguard, Sanguinesti staff (uncharged)
+Tombs of Amascut uniques: Osmumten's fang, Lightbearer, Masori mask, Elidinis' ward
+Defenders: Bronze defender, Adamant defender, Rune defender, Dragon defender
+
+Capes: Fire cape, Infernal cape, Ava's accumulator, Mythical cape
+Obsidian weapons: Toktz-xil-ul, Tzhaar-ket-om, Toktz-xil-ak, Toktz-mej-tal
+Amulets: Amulet of fury, Occult necklace, Salve amulet, Amulet of glory
+Made with zenyte: Amulet of torture, Necklace of anguish, Tormented bracelet, Ring of suffering
+
+Seeds: Ranarr seed, Snapdragon seed, Magic seed, Watermelon seed
+Farming tools: Rake, Seed dibber, Secateurs, Spade
+Fruit: Banana, Pineapple, Strawberry, Watermelon
+Hides an animal: Battlestaff, Dramen staff, Bowl, Steel bar
+
+Axes: Bronze axe, Steel axe, Mithril axe, Rune axe
+Angler outfit: Angler hat, Angler top, Angler waders, Angler boots
+Lumberjack outfit: Lumberjack hat, Lumberjack top, Lumberjack legs, Lumberjack boots
+Wintertodt rewards: Bruma torch, Tome of fire, Warm gloves, Dragon axe
+
+Arrows: Bronze arrow, Rune arrow, Dragon arrow, Amethyst arrow
+Crossbows: Adamant crossbow, Rune crossbow, Dragon hunter crossbow, Zaryte crossbow
+Thrown weapons: Dragon dart, Rune knife, Black chinchompa, Dragon thrownaxe
+Commander Zilyana drops: Armadyl crossbow, Saradomin sword, Saradomin's light, Saradomin hilt
+
+Tutorial Island starter items: Tinderbox, Small fishing net, Bronze axe, Bronze pickaxe
+Crafting tools: Needle, Chisel, Glassblowing pipe, Ring mould
+Quest items: Silverlight, Excalibur, Ghostspeak amulet, Barcrawl card
+Cake ingredients: Pot of flour, Egg, Bucket of milk, Cake tin
+
+Elemental staves: Staff of air, Staff of fire, Staff of water, Staff of earth
+Mystic robes: Mystic hat, Mystic robe top, Mystic robe bottom, Mystic boots
+Olm's magic drops: Ancestral hat, Ancestral robe top, Ancestral robe bottom, Kodai wand
+Tiaras: Air tiara, Fire tiara, Water tiara, Earth tiara
+
+Baked goods: Cake, Chocolate cake, Redberry pie, Apple pie
+High level fish: Anglerfish, Dark crab, Manta ray, Sea turtle
+Gnome food: Toad crunchies, Chocchip crunchies, Worm hole, Veg ball
+Summer pie ingredients: Strawberry, Watermelon, Cooking apple, Pie shell
+
+Defenders: Bronze defender, Iron defender, Rune defender, Dragon defender
+Shields and wards: Dragonfire shield, Malediction ward, Odium ward, Crystal shield
+Rune armour: Rune full helm, Rune platebody, Rune platelegs, Rune kiteshield
+Gilded armour: Gilded full helm, Gilded platebody, Gilded platelegs, Gilded kiteshield
+
+Skilling pets: Heron, Beaver, Rocky, Giant squirrel
+Wilderness boss pets: Callisto cub, Venenatis spiderling, Vet'ion jr., Scorpia's offspring
+God Wars pets: Pet general graardor, Pet k'ril tsutsaroth, Pet kree'arra, Pet zilyana
+Skilling boss pets: Phoenix, Smolcano, Tiny tempor, Abyssal protector
+
+God books: Holy book, Unholy book, Book of balance, Book of war
+Godswords: Armadyl godsword, Bandos godsword, Saradomin godsword, Zamorak godsword
+K'ril Tsutsaroth drops: Zamorakian spear, Staff of the dead, Steam battlestaff, Zamorak hilt
+General Graardor drops: Bandos chestplate, Bandos tassets, Bandos boots, Bandos hilt
+
+Fremennik helms: Berserker helm, Archer helm, Farseer helm, Warrior helm
+Rock-shell armour: Rock-shell helm, Rock-shell plate, Rock-shell legs, Rock-shell boots
+Neitiznot gear: Helm of neitiznot, Neitiznot shield, Yak-hide armour, Neitiznot faceguard
+Dagannoth Kings rings: Berserker ring, Archers ring, Seers ring, Warrior ring
+
+Elemental runes: Air rune, Water rune, Earth rune, Fire rune
+Combination runes: Mist rune, Dust rune, Mud rune, Smoke rune
+Talismans: Air talisman, Water talisman, Earth talisman, Fire talisman
+Essence pouches: Small pouch, Medium pouch, Large pouch, Giant pouch
+
+Potions: Attack potion(4), Strength potion(4), Defence potion(4), Ranging potion(4)
+Herblore secondaries: Wine of zamorak, Crushed nest, Potato cactus, Jangerberries
+Herbs: Guam leaf, Marrentill, Irit leaf, Kwuarm
+Herbs hiding a creature: Toadflax, Snapdragon, Lantadyme, Cadantine
+
+Teleport tablets: Varrock teleport, Lumbridge teleport, Falador teleport, Camelot teleport
+Planks: Plank, Oak plank, Teak plank, Mahogany plank
+Construction materials: Steel nails, Limestone brick, Marble block, Gold leaf
+Mahogany Homes rewards: Plank sack, Carpenter's helmet, Carpenter's shirt, Amy's saw
+
+Hunter traps: Box trap, Bird snare, Rabbit snare, Noose wand
+Chinchompas: Chinchompa, Red chinchompa, Black chinchompa, Baby chinchompa
+Hunter clothing: Larupia hat, Graahk headdress, Kyatt hat, Spotted cape
+Impling jars: Baby impling jar, Young impling jar, Gourmet impling jar, Dragon impling jar
+
+Void Knight equipment: Void knight top, Void knight robe, Void knight gloves, Void melee helm
+Barbarian Assault rewards: Fighter torso, Penance gloves, Runner boots, Penance skirt
+TzHaar rewards: Fire cape, Infernal cape, Tzrek-jad, Jal-nib-rek
+Ranged hats: Void ranger helm, Ranger hat, Robin Hood hat, Archer helm
+
+Revenant weapons: Craw's bow, Viggora's chainmace, Thammaron's sceptre, Webweaver bow
+Ancient artefacts: Ancient emblem, Ancient totem, Ancient statuette, Ancient medallion
+Mage Arena capes: Saradomin cape, Zamorak cape, Guthix cape, Imbued saradomin cape
+Wilderness boss drops: Ring of the gods, Treasonous ring, Tyrannical ring, Dragon pickaxe
+
+Raw fish: Raw shrimps, Raw trout, Raw salmon, Raw lobster
+Fishing bait: Fishing bait, Feather, Sandworms, Dark fishing bait
+Barbarian fishing: Barbarian rod, Leaping trout, Leaping salmon, Leaping sturgeon
+Caught with a big net: Raw mackerel, Raw cod, Raw bass, Oyster
+
+Gold rings: Sapphire ring, Emerald ring, Ruby ring, Diamond ring
+Enchanted rings: Ring of recoil, Ring of dueling(8), Ring of forging, Ring of life
+Enchanted amulets: Amulet of magic, Amulet of defence, Amulet of strength, Amulet of power
+Enchanted bracelets: Bracelet of clay, Expeditious bracelet, Bracelet of slaughter, Abyssal bracelet(5)
+
+Crush weapons: Dragon mace, Granite maul, Elder maul, Abyssal bludgeon
+Stab weapons: Ghrazi rapier, Dragon dagger, Zamorakian hasta, Osmumten's fang
+Slash weapons: Abyssal whip, Dragon scimitar, Blade of saeldor, Abyssal tentacle
+Two-handed weapons: Dragon 2h sword, Saradomin sword, Armadyl godsword, Scythe of vitur (uncharged)
+
+Skill capes: Attack cape, Strength cape, Defence cape, Magic cape
+Achievement capes: Max cape, Quest point cape, Achievement diary cape, Music cape
+Elite diary rewards: Ardougne cloak 4, Varrock armour 4, Falador shield 4, Karamja gloves 4
+Combat capes: Fire cape, Infernal cape, Mythical cape, Ava's assembler

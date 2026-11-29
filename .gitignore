@@ -7,5 +7,6 @@ build
 nbactions.xml
 nb-configuration.xml
 nbproject/
-*.classtools/.cache/
+*.class
+tools/.cache/
 __pycache__/

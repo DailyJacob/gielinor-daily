@@ -1,24 +1,24 @@
 [
  {
-  "id": 4151,
-  "name": "Abyssal whip",
-  "members": true,
-  "examine": "A weapon from the Abyss.",
-  "highAlch": 72000
+  "id": 946,
+  "name": "Knife",
+  "members": false,
+  "examine": "A dangerous looking knife.",
+  "highAlch": 3
  },
  {
-  "id": 4587,
-  "name": "Dragon scimitar",
-  "members": true,
-  "examine": "A vicious, curved sword.",
-  "highAlch": 60000
+  "id": 221,
+  "name": "Eye of newt",
+  "members": false,
+  "examine": "It seems to be looking at me.",
+  "highAlch": 1
  },
  {
-  "id": 385,
-  "name": "Shark",
+  "id": 861,
+  "name": "Magic shortbow",
   "members": true,
-  "examine": "I'd better be careful eating this.",
-  "highAlch": 102
+  "examine": "Short and magical, but still effective.",
+  "highAlch": 960
  },
  {
   "id": 379,
@@ -28,60 +28,11 @@
   "highAlch": 42
  },
  {
-  "id": 1127,
-  "name": "Rune platebody",
+  "id": 1944,
+  "name": "Egg",
   "members": false,
-  "examine": "Provides excellent protection.",
-  "highAlch": 39000
- },
- {
-  "id": 1215,
-  "name": "Dragon dagger",
-  "members": true,
-  "examine": "A powerful dagger.",
-  "highAlch": 18000
- },
- {
-  "id": 1704,
-  "name": "Amulet of glory",
-  "members": true,
-  "examine": "A very powerful dragonstone amulet.",
-  "highAlch": 10575
- },
- {
-  "id": 554,
-  "name": "Fire rune",
-  "members": false,
-  "examine": "One of the 4 basic elemental Runes.",
+  "examine": "A nice fresh egg.",
   "highAlch": 2
- },
- {
-  "id": 561,
-  "name": "Nature rune",
-  "members": false,
-  "examine": "Used for alchemy spells.",
-  "highAlch": 108
- },
- {
-  "id": 563,
-  "name": "Law rune",
-  "members": false,
-  "examine": "Used for teleport spells.",
-  "highAlch": 144
- },
- {
-  "id": 995,
-  "name": "Coins",
-  "members": false,
-  "examine": "Lovely money!",
-  "highAlch": 0
- },
- {
-  "id": 526,
-  "name": "Bones",
-  "members": false,
-  "examine": "Bones are for burying!",
-  "highAlch": 0
  },
  {
   "id": 536,
@@ -91,39 +42,102 @@
   "highAlch": 96
  },
  {
-  "id": 1739,
-  "name": "Cowhide",
+  "id": 1265,
+  "name": "Bronze pickaxe",
   "members": false,
-  "examine": "I should take this to the tannery.",
+  "examine": "Used for mining.",
+  "highAlch": 0
+ },
+ {
+  "id": 6585,
+  "name": "Amulet of fury",
+  "members": true,
+  "examine": "A very powerful onyx amulet.",
+  "highAlch": 121200
+ },
+ {
+  "id": 592,
+  "name": "Ashes",
+  "members": false,
+  "examine": "A heap of ashes.",
   "highAlch": 1
  },
  {
-  "id": 314,
-  "name": "Feather",
+  "id": 2347,
+  "name": "Hammer",
   "members": false,
-  "examine": "Used for fly fishing.",
+  "examine": "Good for hitting things!",
+  "highAlch": 0
+ },
+ {
+  "id": 561,
+  "name": "Nature rune",
+  "members": false,
+  "examine": "Used for alchemy spells.",
+  "highAlch": 108
+ },
+ {
+  "id": 11834,
+  "name": "Bandos tassets",
+  "members": true,
+  "examine": "A sturdy pair of tassets.",
+  "highAlch": 173946
+ },
+ {
+  "id": 1319,
+  "name": "Rune 2h sword",
+  "members": false,
+  "examine": "A two handed sword.",
+  "highAlch": 38400
+ },
+ {
+  "id": 1539,
+  "name": "Steel nails",
+  "members": false,
+  "examine": "Keeps things in place fairly permanently.",
   "highAlch": 1
  },
  {
-  "id": 440,
-  "name": "Iron ore",
-  "members": false,
-  "examine": "This needs refining.",
-  "highAlch": 10
+  "id": 1704,
+  "name": "Amulet of glory",
+  "members": true,
+  "examine": "A very powerful dragonstone amulet.",
+  "highAlch": 10575
  },
  {
-  "id": 453,
-  "name": "Coal",
+  "id": 311,
+  "name": "Harpoon",
   "members": false,
-  "examine": "Hmm a non-renewable energy source!",
-  "highAlch": 27
+  "examine": "Useful for catching really big fish.",
+  "highAlch": 3
  },
  {
-  "id": 451,
-  "name": "Runite ore",
-  "members": false,
-  "examine": "This needs refining.",
-  "highAlch": 1920
+  "id": 4716,
+  "name": "Dharok's helm",
+  "members": true,
+  "examine": "Dharok the Wretched's helm.",
+  "highAlch": 61800
+ },
+ {
+  "id": 2572,
+  "name": "Ring of wealth",
+  "members": true,
+  "examine": "It can be charged at the Fountain of Rune.",
+  "highAlch": 10575
+ },
+ {
+  "id": 11802,
+  "name": "Armadyl godsword",
+  "members": true,
+  "examine": "A beautiful, heavy sword.",
+  "highAlch": 750000
+ },
+ {
+  "id": 3853,
+  "name": "Games necklace(8)",
+  "members": true,
+  "examine": "An enchanted necklace.",
+  "highAlch": 630
  },
  {
   "id": 2357,
@@ -133,53 +147,39 @@
   "highAlch": 180
  },
  {
-  "id": 2353,
-  "name": "Steel bar",
+  "id": 1601,
+  "name": "Diamond",
   "members": false,
-  "examine": "It's a bar of steel.",
-  "highAlch": 60
+  "examine": "This looks valuable.",
+  "highAlch": 1200
  },
  {
-  "id": 1513,
-  "name": "Magic logs",
-  "members": true,
-  "examine": "Logs cut from a magic tree.",
-  "highAlch": 192
- },
- {
-  "id": 1515,
-  "name": "Yew logs",
+  "id": 952,
+  "name": "Spade",
   "members": false,
-  "examine": "Logs cut from a yew tree.",
-  "highAlch": 96
+  "examine": "A slightly muddy spade.",
+  "highAlch": 1
  },
  {
-  "id": 1521,
-  "name": "Oak logs",
+  "id": 1053,
+  "name": "Green halloween mask",
   "members": false,
-  "examine": "Logs cut from an oak tree.",
-  "highAlch": 12
+  "examine": "Aaaarrrghhh ... I'm a monster.",
+  "highAlch": 9
  },
  {
-  "id": 257,
-  "name": "Ranarr weed",
+  "id": 8782,
+  "name": "Mahogany plank",
   "members": true,
-  "examine": "A useful herb.",
-  "highAlch": 15
+  "examine": "A plank of expensive mahogany.",
+  "highAlch": 900
  },
  {
-  "id": 3000,
-  "name": "Snapdragon",
+  "id": 11959,
+  "name": "Black chinchompa",
   "members": true,
-  "examine": "A powerful herb.",
-  "highAlch": 35
- },
- {
-  "id": 269,
-  "name": "Torstol",
-  "members": true,
-  "examine": "A powerful herb.",
-  "highAlch": 45
+  "examine": "Just plain nasty.",
+  "highAlch": 144
  },
  {
   "id": 2434,
@@ -189,129 +189,157 @@
   "highAlch": 114
  },
  {
-  "id": 3024,
-  "name": "Super restore(4)",
+  "id": 11838,
+  "name": "Saradomin sword",
   "members": true,
-  "examine": "4 doses of super restore potion.",
-  "highAlch": 180
+  "examine": "The incredible blade of an Icyene.",
+  "highAlch": 78000
  },
  {
-  "id": 6685,
-  "name": "Saradomin brew(4)",
+  "id": 11840,
+  "name": "Dragon boots",
   "members": true,
-  "examine": "4 doses of Saradomin brew.",
-  "highAlch": 120
+  "examine": "These will protect my feet.",
+  "highAlch": 12000
  },
  {
-  "id": 12625,
-  "name": "Stamina potion(4)",
+  "id": 11785,
+  "name": "Armadyl crossbow",
   "members": true,
-  "examine": "4 doses of stamina potion.",
-  "highAlch": 240
+  "examine": "A weapon originally developed for Armadyl's forces.",
+  "highAlch": 594000
  },
  {
-  "id": 12695,
-  "name": "Super combat potion(4)",
+  "id": 1275,
+  "name": "Rune pickaxe",
+  "members": false,
+  "examine": "Used for mining.",
+  "highAlch": 19200
+ },
+ {
+  "id": 4153,
+  "name": "Granite maul",
   "members": true,
-  "examine": "4 doses of super combat potion.",
-  "highAlch": 150
+  "examine": "Simplicity is the best weapon.",
+  "highAlch": 30000
  },
  {
-  "id": 13441,
-  "name": "Anglerfish",
+  "id": 451,
+  "name": "Runite ore",
+  "members": false,
+  "examine": "This needs refining.",
+  "highAlch": 1920
+ },
+ {
+  "id": 4551,
+  "name": "Spiny helmet",
   "members": true,
-  "examine": "I hope this tastes better than it looks.",
-  "highAlch": 270
- },
- {
-  "id": 3144,
-  "name": "Cooked karambwan",
-  "members": true,
-  "examine": "Cooked octopus. It looks very nutritious.",
-  "highAlch": 150
- },
- {
-  "id": 7946,
-  "name": "Monkfish",
-  "members": true,
-  "examine": "A tasty fish.",
-  "highAlch": 138
- },
- {
-  "id": 373,
-  "name": "Swordfish",
-  "members": false,
-  "examine": "I'd better be careful eating this!",
-  "highAlch": 48
- },
- {
-  "id": 333,
-  "name": "Trout",
-  "members": false,
-  "examine": "Some nicely cooked trout.",
-  "highAlch": 6
- },
- {
-  "id": 329,
-  "name": "Salmon",
-  "members": false,
-  "examine": "Some nicely cooked salmon.",
-  "highAlch": 18
- },
- {
-  "id": 315,
-  "name": "Shrimps",
-  "members": false,
-  "examine": "Some nicely cooked shrimp.",
-  "highAlch": 3
- },
- {
-  "id": 2309,
-  "name": "Bread",
-  "members": false,
-  "examine": "Nice crispy bread.",
-  "highAlch": 7
- },
- {
-  "id": 1891,
-  "name": "Cake",
-  "members": false,
-  "examine": "A plain sponge cake.",
-  "highAlch": 30
- },
- {
-  "id": 1897,
-  "name": "Chocolate cake",
-  "members": false,
-  "examine": "This looks very tasty.",
-  "highAlch": 42
- },
- {
-  "id": 2301,
-  "name": "Pineapple pizza",
-  "members": true,
-  "examine": "A tropicana pizza.",
-  "highAlch": 60
- },
- {
-  "id": 1963,
-  "name": "Banana",
-  "members": false,
-  "examine": "Mmm this looks tasty.",
-  "highAlch": 1
- },
- {
-  "id": 1965,
-  "name": "Cabbage",
-  "members": false,
-  "examine": "Yuck I don't like cabbage.",
-  "highAlch": 0
+  "examine": "You don't want to wear it inside-out.",
+  "highAlch": 390
  },
  {
   "id": 1942,
   "name": "Potato",
   "members": false,
   "examine": "This could be used to make a good stew.",
+  "highAlch": 0
+ },
+ {
+  "id": 1925,
+  "name": "Bucket",
+  "members": false,
+  "examine": "It's a wooden bucket.",
+  "highAlch": 1
+ },
+ {
+  "id": 11284,
+  "name": "Dragonfire shield",
+  "members": true,
+  "examine": "A heavy shield with a snarling, draconic visage.",
+  "highAlch": 1200000
+ },
+ {
+  "id": 563,
+  "name": "Law rune",
+  "members": false,
+  "examine": "Used for teleport spells.",
+  "highAlch": 144
+ },
+ {
+  "id": 1359,
+  "name": "Rune axe",
+  "members": false,
+  "examine": "A powerful axe.",
+  "highAlch": 7680
+ },
+ {
+  "id": 257,
+  "name": "Ranarr weed",
+  "members": true,
+  "examine": "A useful herb.",
+  "highAlch": 15
+ },
+ {
+  "id": 6737,
+  "name": "Berserker ring",
+  "members": true,
+  "examine": "A ring reputed to bring out a berserk fury in its wearer.",
+  "highAlch": 6000
+ },
+ {
+  "id": 5504,
+  "name": "Strawberry",
+  "members": true,
+  "examine": "A freshly picked strawberry.",
+  "highAlch": 10
+ },
+ {
+  "id": 1933,
+  "name": "Pot of flour",
+  "members": false,
+  "examine": "There is flour in this pot.",
+  "highAlch": 6
+ },
+ {
+  "id": 4587,
+  "name": "Dragon scimitar",
+  "members": true,
+  "examine": "A vicious, curved sword.",
+  "highAlch": 60000
+ },
+ {
+  "id": 5075,
+  "name": "Bird nest",
+  "members": true,
+  "examine": "It's an empty bird's nest.",
+  "highAlch": 271
+ },
+ {
+  "id": 401,
+  "name": "Seaweed",
+  "members": true,
+  "examine": "Slightly damp seaweed.",
+  "highAlch": 1
+ },
+ {
+  "id": 21003,
+  "name": "Elder maul",
+  "members": true,
+  "examine": "A maul crafted from the component parts of Tekton.",
+  "highAlch": 300006
+ },
+ {
+  "id": 1201,
+  "name": "Rune kiteshield",
+  "members": false,
+  "examine": "A large metal shield.",
+  "highAlch": 32640
+ },
+ {
+  "id": 8007,
+  "name": "Varrock teleport",
+  "members": true,
+  "examine": "A teleport to Varrock.",
   "highAlch": 0
  },
  {
@@ -322,661 +350,24 @@
   "highAlch": 1
  },
  {
-  "id": 1927,
-  "name": "Bucket of milk",
-  "members": false,
-  "examine": "It's a bucket of milk.",
-  "highAlch": 3
- },
- {
-  "id": 1944,
-  "name": "Egg",
-  "members": false,
-  "examine": "A nice fresh egg.",
-  "highAlch": 2
- },
- {
-  "id": 1933,
-  "name": "Pot of flour",
-  "members": false,
-  "examine": "There is flour in this pot.",
-  "highAlch": 6
- },
- {
-  "id": 1993,
-  "name": "Jug of wine",
-  "members": false,
-  "examine": "It's full of wine.",
-  "highAlch": 0
- },
- {
-  "id": 1917,
-  "name": "Beer",
-  "members": false,
-  "examine": "A glass of frothy ale.",
-  "highAlch": 1
- },
- {
-  "id": 590,
-  "name": "Tinderbox",
-  "members": false,
-  "examine": "Useful for lighting a fire.",
-  "highAlch": 0
- },
- {
-  "id": 2347,
-  "name": "Hammer",
-  "members": false,
-  "examine": "Good for hitting things!",
-  "highAlch": 0
- },
- {
-  "id": 1755,
-  "name": "Chisel",
-  "members": false,
-  "examine": "Good for detailed crafting.",
-  "highAlch": 0
- },
- {
-  "id": 946,
-  "name": "Knife",
-  "members": false,
-  "examine": "A dangerous looking knife.",
-  "highAlch": 3
- },
- {
-  "id": 1733,
-  "name": "Needle",
-  "members": false,
-  "examine": "Used with a thread to make clothes.",
-  "highAlch": 0
- },
- {
-  "id": 952,
-  "name": "Spade",
-  "members": false,
-  "examine": "A slightly muddy spade.",
-  "highAlch": 1
- },
- {
-  "id": 5341,
-  "name": "Rake",
+  "id": 1513,
+  "name": "Magic logs",
   "members": true,
-  "examine": "Use this to clear weeds.",
-  "highAlch": 3
+  "examine": "Logs cut from a magic tree.",
+  "highAlch": 192
  },
  {
-  "id": 1925,
-  "name": "Bucket",
+  "id": 2309,
+  "name": "Bread",
   "members": false,
-  "examine": "It's a wooden bucket.",
-  "highAlch": 1
- },
- {
-  "id": 1931,
-  "name": "Pot",
-  "members": false,
-  "examine": "This pot is empty.",
-  "highAlch": 0
- },
- {
-  "id": 1923,
-  "name": "Bowl",
-  "members": false,
-  "examine": "Useful for mixing things.",
-  "highAlch": 2
- },
- {
-  "id": 954,
-  "name": "Rope",
-  "members": false,
-  "examine": "A coil of rope.",
-  "highAlch": 10
+  "examine": "Nice crispy bread.",
+  "highAlch": 7
  },
  {
   "id": 301,
   "name": "Lobster pot",
   "members": false,
   "examine": "Useful for catching lobsters.",
-  "highAlch": 12
- },
- {
-  "id": 311,
-  "name": "Harpoon",
-  "members": false,
-  "examine": "Useful for catching really big fish.",
-  "highAlch": 3
- },
- {
-  "id": 1265,
-  "name": "Bronze pickaxe",
-  "members": false,
-  "examine": "Used for mining.",
-  "highAlch": 0
- },
- {
-  "id": 1275,
-  "name": "Rune pickaxe",
-  "members": false,
-  "examine": "Used for mining.",
-  "highAlch": 19200
- },
- {
-  "id": 11920,
-  "name": "Dragon pickaxe",
-  "members": true,
-  "examine": "If rocks could feel fear, they'd fear this.",
-  "highAlch": 58770
- },
- {
-  "id": 1359,
-  "name": "Rune axe",
-  "members": false,
-  "examine": "A powerful axe.",
-  "highAlch": 7680
- },
- {
-  "id": 6739,
-  "name": "Dragon axe",
-  "members": true,
-  "examine": "A very powerful axe.",
-  "highAlch": 33000
- },
- {
-  "id": 1333,
-  "name": "Rune scimitar",
-  "members": false,
-  "examine": "A vicious, curved sword.",
-  "highAlch": 15360
- },
- {
-  "id": 1319,
-  "name": "Rune 2h sword",
-  "members": false,
-  "examine": "A two handed sword.",
-  "highAlch": 38400
- },
- {
-  "id": 4153,
-  "name": "Granite maul",
-  "members": true,
-  "examine": "Simplicity is the best weapon.",
-  "highAlch": 30000
- },
- {
-  "id": 13652,
-  "name": "Dragon claws",
-  "members": true,
-  "examine": "A set of fighting claws.",
-  "highAlch": 123000
- },
- {
-  "id": 13576,
-  "name": "Dragon warhammer",
-  "members": true,
-  "examine": "Spikey, close combat weapon.",
-  "highAlch": 72000
- },
- {
-  "id": 11802,
-  "name": "Armadyl godsword",
-  "members": true,
-  "examine": "A beautiful, heavy sword.",
-  "highAlch": 750000
- },
- {
-  "id": 11832,
-  "name": "Bandos chestplate",
-  "members": true,
-  "examine": "A sturdy chestplate.",
-  "highAlch": 174006
- },
- {
-  "id": 11834,
-  "name": "Bandos tassets",
-  "members": true,
-  "examine": "A sturdy pair of tassets.",
-  "highAlch": 173946
- },
- {
-  "id": 11785,
-  "name": "Armadyl crossbow",
-  "members": true,
-  "examine": "A weapon originally developed for Armadyl's forces.",
-  "highAlch": 594000
- },
- {
-  "id": 20997,
-  "name": "Twisted bow",
-  "members": true,
-  "examine": "A mystical bow carved from the twisted remains of the Great Olm.",
-  "highAlch": 2400000
- },
- {
-  "id": 11840,
-  "name": "Dragon boots",
-  "members": true,
-  "examine": "These will protect my feet.",
-  "highAlch": 12000
- },
- {
-  "id": 6737,
-  "name": "Berserker ring",
-  "members": true,
-  "examine": "A ring reputed to bring out a berserk fury in its wearer.",
-  "highAlch": 6000
- },
- {
-  "id": 6585,
-  "name": "Amulet of fury",
-  "members": true,
-  "examine": "A very powerful onyx amulet.",
-  "highAlch": 121200
- },
- {
-  "id": 861,
-  "name": "Magic shortbow",
-  "members": true,
-  "examine": "Short and magical, but still effective.",
-  "highAlch": 960
- },
- {
-  "id": 9185,
-  "name": "Rune crossbow",
-  "members": true,
-  "examine": "A runite crossbow.",
-  "highAlch": 9720
- },
- {
-  "id": 11235,
-  "name": "Dark bow",
-  "members": true,
-  "examine": "A bow from a darker dimension.",
-  "highAlch": 72001
- },
- {
-  "id": 892,
-  "name": "Rune arrow",
-  "members": true,
-  "examine": "Arrows with rune heads.",
-  "highAlch": 240
- },
- {
-  "id": 11230,
-  "name": "Dragon dart",
-  "members": true,
-  "examine": "A deadly throwing dart with a dragon tip.",
-  "highAlch": 300
- },
- {
-  "id": 10033,
-  "name": "Chinchompa",
-  "members": true,
-  "examine": "Handle with care.",
-  "highAlch": 84
- },
- {
-  "id": 11959,
-  "name": "Black chinchompa",
-  "members": true,
-  "examine": "Just plain nasty.",
-  "highAlch": 144
- },
- {
-  "id": 4675,
-  "name": "Ancient staff",
-  "members": true,
-  "examine": "A magical staff of ancient origin...",
-  "highAlch": 60000
- },
- {
-  "id": 1387,
-  "name": "Staff of fire",
-  "members": false,
-  "examine": "A Magical staff.",
-  "highAlch": 900
- },
- {
-  "id": 4091,
-  "name": "Mystic robe top",
-  "members": true,
-  "examine": "The upper half of a magical robe.",
-  "highAlch": 72000
- },
- {
-  "id": 4708,
-  "name": "Ahrim's hood",
-  "members": true,
-  "examine": "Ahrim the Blighted's leather hood.",
-  "highAlch": 7800
- },
- {
-  "id": 4716,
-  "name": "Dharok's helm",
-  "members": true,
-  "examine": "Dharok the Wretched's helm.",
-  "highAlch": 61800
- },
- {
-  "id": 4734,
-  "name": "Karil's crossbow",
-  "members": true,
-  "examine": "Karil the Tainted's repeating crossbow.",
-  "highAlch": 96000
- },
- {
-  "id": 4755,
-  "name": "Verac's flail",
-  "members": true,
-  "examine": "Verac the Defiled's flail.",
-  "highAlch": 96000
- },
- {
-  "id": 13265,
-  "name": "Abyssal dagger",
-  "members": true,
-  "examine": "Something sharp from the body of a defeated Abyssal Sire.",
-  "highAlch": 69000
- },
- {
-  "id": 11824,
-  "name": "Zamorakian spear",
-  "members": true,
-  "examine": "An evil spear.",
-  "highAlch": 60003
- },
- {
-  "id": 11838,
-  "name": "Saradomin sword",
-  "members": true,
-  "examine": "The incredible blade of an Icyene.",
-  "highAlch": 78000
- },
- {
-  "id": 22324,
-  "name": "Ghrazi rapier",
-  "members": true,
-  "examine": "A razor sharp rapier, smeared with vampyric blood.",
-  "highAlch": 3000000
- },
- {
-  "id": 21003,
-  "name": "Elder maul",
-  "members": true,
-  "examine": "A maul crafted from the component parts of Tekton.",
-  "highAlch": 300006
- },
- {
-  "id": 11284,
-  "name": "Dragonfire shield",
-  "members": true,
-  "examine": "A heavy shield with a snarling, draconic visage.",
-  "highAlch": 1200000
- },
- {
-  "id": 1201,
-  "name": "Rune kiteshield",
-  "members": false,
-  "examine": "A large metal shield.",
-  "highAlch": 32640
- },
- {
-  "id": 1163,
-  "name": "Rune full helm",
-  "members": false,
-  "examine": "A full face helmet.",
-  "highAlch": 21120
- },
- {
-  "id": 2503,
-  "name": "Black d'hide body",
-  "members": true,
-  "examine": "Made from 100% real dragonhide.",
-  "highAlch": 8088
- },
- {
-  "id": 1135,
-  "name": "Green d'hide body",
-  "members": false,
-  "examine": "Made from 100% real dragonhide.",
-  "highAlch": 4680
- },
- {
-  "id": 1042,
-  "name": "Blue partyhat",
-  "members": false,
-  "examine": "A nice hat from a cracker.",
-  "highAlch": 0
- },
- {
-  "id": 1038,
-  "name": "Red partyhat",
-  "members": false,
-  "examine": "A nice hat from a cracker.",
-  "highAlch": 0
- },
- {
-  "id": 1050,
-  "name": "Santa hat",
-  "members": false,
-  "examine": "It's a Santa hat.",
-  "highAlch": 96
- },
- {
-  "id": 962,
-  "name": "Christmas cracker",
-  "members": false,
-  "examine": "I need to pull this.",
-  "highAlch": 0
- },
- {
-  "id": 1053,
-  "name": "Green halloween mask",
-  "members": false,
-  "examine": "Aaaarrrghhh ... I'm a monster.",
-  "highAlch": 9
- },
- {
-  "id": 2577,
-  "name": "Ranger boots",
-  "members": true,
-  "examine": "Lightweight boots ideal for rangers.",
-  "highAlch": 120
- },
- {
-  "id": 3105,
-  "name": "Climbing boots",
-  "members": true,
-  "examine": "Boots made for climbing.",
-  "highAlch": 7
- },
- {
-  "id": 9419,
-  "name": "Mith grapple",
-  "members": true,
-  "examine": "A mithril grapple tipped bolt with a rope.",
-  "highAlch": 0
- },
- {
-  "id": 2552,
-  "name": "Ring of dueling(8)",
-  "members": true,
-  "examine": "An enchanted ring.",
-  "highAlch": 765
- },
- {
-  "id": 3853,
-  "name": "Games necklace(8)",
-  "members": true,
-  "examine": "An enchanted necklace.",
-  "highAlch": 630
- },
- {
-  "id": 2572,
-  "name": "Ring of wealth",
-  "members": true,
-  "examine": "It can be charged at the Fountain of Rune.",
-  "highAlch": 10575
- },
- {
-  "id": 1601,
-  "name": "Diamond",
-  "members": false,
-  "examine": "This looks valuable.",
-  "highAlch": 1200
- },
- {
-  "id": 1615,
-  "name": "Dragonstone",
-  "members": true,
-  "examine": "This looks valuable.",
-  "highAlch": 6000
- },
- {
-  "id": 6573,
-  "name": "Onyx",
-  "members": true,
-  "examine": "This looks valuable.",
-  "highAlch": 120000
- },
- {
-  "id": 19493,
-  "name": "Zenyte",
-  "members": true,
-  "examine": "This looks valuable.",
-  "highAlch": 45000
- },
- {
-  "id": 1603,
-  "name": "Ruby",
-  "members": false,
-  "examine": "This looks valuable.",
-  "highAlch": 600
- },
- {
-  "id": 1623,
-  "name": "Uncut sapphire",
-  "members": false,
-  "examine": "This would be worth more cut.",
-  "highAlch": 15
- },
- {
-  "id": 1761,
-  "name": "Soft clay",
-  "members": false,
-  "examine": "Clay soft enough to mould.",
-  "highAlch": 1
- },
- {
-  "id": 1783,
-  "name": "Bucket of sand",
-  "members": true,
-  "examine": "One of the ingredients for making glass.",
-  "highAlch": 1
- },
- {
-  "id": 401,
-  "name": "Seaweed",
-  "members": true,
-  "examine": "Slightly damp seaweed.",
-  "highAlch": 1
- },
- {
-  "id": 1775,
-  "name": "Molten glass",
-  "members": true,
-  "examine": "Hot glass ready to be blown into useful objects.",
-  "highAlch": 1
- },
- {
-  "id": 1779,
-  "name": "Flax",
-  "members": true,
-  "examine": "I should use this with a spinning wheel.",
-  "highAlch": 3
- },
- {
-  "id": 1777,
-  "name": "Bow string",
-  "members": true,
-  "examine": "I need a bow stave to attach this to.",
-  "highAlch": 6
- },
- {
-  "id": 1759,
-  "name": "Ball of wool",
-  "members": false,
-  "examine": "Spun from wool.",
-  "highAlch": 1
- },
- {
-  "id": 592,
-  "name": "Ashes",
-  "members": false,
-  "examine": "A heap of ashes.",
-  "highAlch": 1
- },
- {
-  "id": 7936,
-  "name": "Pure essence",
-  "members": false,
-  "examine": "An unimbued rune of extra capability.",
-  "highAlch": 2
- },
- {
-  "id": 5982,
-  "name": "Watermelon",
-  "members": true,
-  "examine": "A juicy watermelon.",
-  "highAlch": 28
- },
- {
-  "id": 5504,
-  "name": "Strawberry",
-  "members": true,
-  "examine": "A freshly picked strawberry.",
-  "highAlch": 10
- },
- {
-  "id": 1955,
-  "name": "Cooking apple",
-  "members": false,
-  "examine": "Keeps the doctor away.",
-  "highAlch": 0
- },
- {
-  "id": 1987,
-  "name": "Grapes",
-  "members": false,
-  "examine": "Good grapes for wine making.",
-  "highAlch": 0
- },
- {
-  "id": 225,
-  "name": "Limpwurt root",
-  "members": false,
-  "examine": "The root of a limpwurt plant.",
-  "highAlch": 4
- },
- {
-  "id": 231,
-  "name": "Snape grass",
-  "members": true,
-  "examine": "Strange spiky grass.",
-  "highAlch": 6
- },
- {
-  "id": 221,
-  "name": "Eye of newt",
-  "members": false,
-  "examine": "It seems to be looking at me.",
-  "highAlch": 1
- },
- {
-  "id": 12934,
-  "name": "Zulrah's scales",
-  "members": true,
-  "examine": "Flakes of toxic snakeskin.",
   "highAlch": 12
  },
  {
@@ -987,81 +378,32 @@
   "highAlch": 66000
  },
  {
-  "id": 5075,
-  "name": "Bird nest",
-  "members": true,
-  "examine": "It's an empty bird's nest.",
-  "highAlch": 271
- },
- {
-  "id": 8782,
-  "name": "Mahogany plank",
-  "members": true,
-  "examine": "A plank of expensive mahogany.",
-  "highAlch": 900
- },
- {
-  "id": 8778,
-  "name": "Oak plank",
-  "members": true,
-  "examine": "A plank of sturdy oak.",
-  "highAlch": 150
- },
- {
-  "id": 1539,
-  "name": "Steel nails",
+  "id": 962,
+  "name": "Christmas cracker",
   "members": false,
-  "examine": "Keeps things in place fairly permanently.",
-  "highAlch": 1
- },
- {
-  "id": 2,
-  "name": "Steel cannonball",
-  "members": true,
-  "examine": "Ammo suited for a boat's cannon or for a dwarf multicannon.",
-  "highAlch": 3
- },
- {
-  "id": 8007,
-  "name": "Varrock teleport",
-  "members": true,
-  "examine": "A teleport to Varrock.",
+  "examine": "I need to pull this.",
   "highAlch": 0
  },
  {
-  "id": 8013,
-  "name": "Teleport to house",
-  "members": true,
-  "examine": "A teleport to one's own house.",
-  "highAlch": 0
+  "id": 333,
+  "name": "Trout",
+  "members": false,
+  "examine": "Some nicely cooked trout.",
+  "highAlch": 6
  },
  {
-  "id": 4551,
-  "name": "Spiny helmet",
+  "id": 20997,
+  "name": "Twisted bow",
   "members": true,
-  "examine": "You don't want to wear it inside-out.",
-  "highAlch": 390
+  "examine": "A mystical bow carved from the twisted remains of the Great Olm.",
+  "highAlch": 2400000
  },
  {
-  "id": 4166,
-  "name": "Earmuffs",
+  "id": 2552,
+  "name": "Ring of dueling(8)",
   "members": true,
-  "examine": "These will protect my ears from loud noise.",
-  "highAlch": 120
- },
- {
-  "id": 4168,
-  "name": "Nose peg",
-  "members": true,
-  "examine": "Protects me from any bad smells.",
-  "highAlch": 120
- },
- {
-  "id": 4156,
-  "name": "Mirror shield",
-  "members": true,
-  "examine": "I can just about see things in this shield's reflection.",
-  "highAlch": 3000
+  "examine": "An enchanted ring.",
+  "highAlch": 765
  },
  {
   "id": 11902,
@@ -1071,10 +413,668 @@
   "highAlch": 40800
  },
  {
+  "id": 4166,
+  "name": "Earmuffs",
+  "members": true,
+  "examine": "These will protect my ears from loud noise.",
+  "highAlch": 120
+ },
+ {
+  "id": 1927,
+  "name": "Bucket of milk",
+  "members": false,
+  "examine": "It's a bucket of milk.",
+  "highAlch": 3
+ },
+ {
+  "id": 1759,
+  "name": "Ball of wool",
+  "members": false,
+  "examine": "Spun from wool.",
+  "highAlch": 1
+ },
+ {
+  "id": 6685,
+  "name": "Saradomin brew(4)",
+  "members": true,
+  "examine": "4 doses of Saradomin brew.",
+  "highAlch": 120
+ },
+ {
+  "id": 554,
+  "name": "Fire rune",
+  "members": false,
+  "examine": "One of the 4 basic elemental Runes.",
+  "highAlch": 2
+ },
+ {
+  "id": 6573,
+  "name": "Onyx",
+  "members": true,
+  "examine": "This looks valuable.",
+  "highAlch": 120000
+ },
+ {
+  "id": 5982,
+  "name": "Watermelon",
+  "members": true,
+  "examine": "A juicy watermelon.",
+  "highAlch": 28
+ },
+ {
+  "id": 13652,
+  "name": "Dragon claws",
+  "members": true,
+  "examine": "A set of fighting claws.",
+  "highAlch": 123000
+ },
+ {
+  "id": 3144,
+  "name": "Cooked karambwan",
+  "members": true,
+  "examine": "Cooked octopus. It looks very nutritious.",
+  "highAlch": 150
+ },
+ {
+  "id": 4708,
+  "name": "Ahrim's hood",
+  "members": true,
+  "examine": "Ahrim the Blighted's leather hood.",
+  "highAlch": 7800
+ },
+ {
+  "id": 11235,
+  "name": "Dark bow",
+  "members": true,
+  "examine": "A bow from a darker dimension.",
+  "highAlch": 72001
+ },
+ {
+  "id": 9185,
+  "name": "Rune crossbow",
+  "members": true,
+  "examine": "A runite crossbow.",
+  "highAlch": 9720
+ },
+ {
+  "id": 12625,
+  "name": "Stamina potion(4)",
+  "members": true,
+  "examine": "4 doses of stamina potion.",
+  "highAlch": 240
+ },
+ {
+  "id": 1623,
+  "name": "Uncut sapphire",
+  "members": false,
+  "examine": "This would be worth more cut.",
+  "highAlch": 15
+ },
+ {
+  "id": 12934,
+  "name": "Zulrah's scales",
+  "members": true,
+  "examine": "Flakes of toxic snakeskin.",
+  "highAlch": 12
+ },
+ {
+  "id": 1923,
+  "name": "Bowl",
+  "members": false,
+  "examine": "Useful for mixing things.",
+  "highAlch": 2
+ },
+ {
+  "id": 1215,
+  "name": "Dragon dagger",
+  "members": true,
+  "examine": "A powerful dagger.",
+  "highAlch": 18000
+ },
+ {
+  "id": 2353,
+  "name": "Steel bar",
+  "members": false,
+  "examine": "It's a bar of steel.",
+  "highAlch": 60
+ },
+ {
+  "id": 995,
+  "name": "Coins",
+  "members": false,
+  "examine": "Lovely money!",
+  "highAlch": 0
+ },
+ {
+  "id": 1050,
+  "name": "Santa hat",
+  "members": false,
+  "examine": "It's a Santa hat.",
+  "highAlch": 96
+ },
+ {
+  "id": 10033,
+  "name": "Chinchompa",
+  "members": true,
+  "examine": "Handle with care.",
+  "highAlch": 84
+ },
+ {
+  "id": 1775,
+  "name": "Molten glass",
+  "members": true,
+  "examine": "Hot glass ready to be blown into useful objects.",
+  "highAlch": 1
+ },
+ {
+  "id": 1931,
+  "name": "Pot",
+  "members": false,
+  "examine": "This pot is empty.",
+  "highAlch": 0
+ },
+ {
+  "id": 1783,
+  "name": "Bucket of sand",
+  "members": true,
+  "examine": "One of the ingredients for making glass.",
+  "highAlch": 1
+ },
+ {
+  "id": 1755,
+  "name": "Chisel",
+  "members": false,
+  "examine": "Good for detailed crafting.",
+  "highAlch": 0
+ },
+ {
+  "id": 2,
+  "name": "Steel cannonball",
+  "members": true,
+  "examine": "Ammo suited for a boat's cannon or for a dwarf multicannon.",
+  "highAlch": 3
+ },
+ {
+  "id": 385,
+  "name": "Shark",
+  "members": true,
+  "examine": "I'd better be careful eating this.",
+  "highAlch": 102
+ },
+ {
+  "id": 4755,
+  "name": "Verac's flail",
+  "members": true,
+  "examine": "Verac the Defiled's flail.",
+  "highAlch": 96000
+ },
+ {
+  "id": 1127,
+  "name": "Rune platebody",
+  "members": false,
+  "examine": "Provides excellent protection.",
+  "highAlch": 39000
+ },
+ {
+  "id": 13265,
+  "name": "Abyssal dagger",
+  "members": true,
+  "examine": "Something sharp from the body of a defeated Abyssal Sire.",
+  "highAlch": 69000
+ },
+ {
+  "id": 4734,
+  "name": "Karil's crossbow",
+  "members": true,
+  "examine": "Karil the Tainted's repeating crossbow.",
+  "highAlch": 96000
+ },
+ {
+  "id": 22324,
+  "name": "Ghrazi rapier",
+  "members": true,
+  "examine": "A razor sharp rapier, smeared with vampyric blood.",
+  "highAlch": 3000000
+ },
+ {
+  "id": 4168,
+  "name": "Nose peg",
+  "members": true,
+  "examine": "Protects me from any bad smells.",
+  "highAlch": 120
+ },
+ {
+  "id": 526,
+  "name": "Bones",
+  "members": false,
+  "examine": "Bones are for burying!",
+  "highAlch": 0
+ },
+ {
+  "id": 4151,
+  "name": "Abyssal whip",
+  "members": true,
+  "examine": "A weapon from the Abyss.",
+  "highAlch": 72000
+ },
+ {
+  "id": 314,
+  "name": "Feather",
+  "members": false,
+  "examine": "Used for fly fishing.",
+  "highAlch": 1
+ },
+ {
+  "id": 1739,
+  "name": "Cowhide",
+  "members": false,
+  "examine": "I should take this to the tannery.",
+  "highAlch": 1
+ },
+ {
+  "id": 1987,
+  "name": "Grapes",
+  "members": false,
+  "examine": "Good grapes for wine making.",
+  "highAlch": 0
+ },
+ {
+  "id": 3105,
+  "name": "Climbing boots",
+  "members": true,
+  "examine": "Boots made for climbing.",
+  "highAlch": 7
+ },
+ {
+  "id": 1135,
+  "name": "Green d'hide body",
+  "members": false,
+  "examine": "Made from 100% real dragonhide.",
+  "highAlch": 4680
+ },
+ {
+  "id": 1779,
+  "name": "Flax",
+  "members": true,
+  "examine": "I should use this with a spinning wheel.",
+  "highAlch": 3
+ },
+ {
+  "id": 2577,
+  "name": "Ranger boots",
+  "members": true,
+  "examine": "Lightweight boots ideal for rangers.",
+  "highAlch": 120
+ },
+ {
+  "id": 7946,
+  "name": "Monkfish",
+  "members": true,
+  "examine": "A tasty fish.",
+  "highAlch": 138
+ },
+ {
+  "id": 1615,
+  "name": "Dragonstone",
+  "members": true,
+  "examine": "This looks valuable.",
+  "highAlch": 6000
+ },
+ {
+  "id": 954,
+  "name": "Rope",
+  "members": false,
+  "examine": "A coil of rope.",
+  "highAlch": 10
+ },
+ {
+  "id": 590,
+  "name": "Tinderbox",
+  "members": false,
+  "examine": "Useful for lighting a fire.",
+  "highAlch": 0
+ },
+ {
+  "id": 1993,
+  "name": "Jug of wine",
+  "members": false,
+  "examine": "It's full of wine.",
+  "highAlch": 0
+ },
+ {
+  "id": 1733,
+  "name": "Needle",
+  "members": false,
+  "examine": "Used with a thread to make clothes.",
+  "highAlch": 0
+ },
+ {
+  "id": 4156,
+  "name": "Mirror shield",
+  "members": true,
+  "examine": "I can just about see things in this shield's reflection.",
+  "highAlch": 3000
+ },
+ {
+  "id": 9419,
+  "name": "Mith grapple",
+  "members": true,
+  "examine": "A mithril grapple tipped bolt with a rope.",
+  "highAlch": 0
+ },
+ {
+  "id": 7936,
+  "name": "Pure essence",
+  "members": false,
+  "examine": "An unimbued rune of extra capability.",
+  "highAlch": 2
+ },
+ {
+  "id": 13576,
+  "name": "Dragon warhammer",
+  "members": true,
+  "examine": "Spikey, close combat weapon.",
+  "highAlch": 72000
+ },
+ {
+  "id": 8013,
+  "name": "Teleport to house",
+  "members": true,
+  "examine": "A teleport to one's own house.",
+  "highAlch": 0
+ },
+ {
+  "id": 892,
+  "name": "Rune arrow",
+  "members": true,
+  "examine": "Arrows with rune heads.",
+  "highAlch": 240
+ },
+ {
+  "id": 269,
+  "name": "Torstol",
+  "members": true,
+  "examine": "A powerful herb.",
+  "highAlch": 45
+ },
+ {
+  "id": 1955,
+  "name": "Cooking apple",
+  "members": false,
+  "examine": "Keeps the doctor away.",
+  "highAlch": 0
+ },
+ {
+  "id": 11824,
+  "name": "Zamorakian spear",
+  "members": true,
+  "examine": "An evil spear.",
+  "highAlch": 60003
+ },
+ {
+  "id": 1761,
+  "name": "Soft clay",
+  "members": false,
+  "examine": "Clay soft enough to mould.",
+  "highAlch": 1
+ },
+ {
+  "id": 13441,
+  "name": "Anglerfish",
+  "members": true,
+  "examine": "I hope this tastes better than it looks.",
+  "highAlch": 270
+ },
+ {
+  "id": 4091,
+  "name": "Mystic robe top",
+  "members": true,
+  "examine": "The upper half of a magical robe.",
+  "highAlch": 72000
+ },
+ {
+  "id": 1891,
+  "name": "Cake",
+  "members": false,
+  "examine": "A plain sponge cake.",
+  "highAlch": 30
+ },
+ {
+  "id": 1333,
+  "name": "Rune scimitar",
+  "members": false,
+  "examine": "A vicious, curved sword.",
+  "highAlch": 15360
+ },
+ {
+  "id": 231,
+  "name": "Snape grass",
+  "members": true,
+  "examine": "Strange spiky grass.",
+  "highAlch": 6
+ },
+ {
+  "id": 11920,
+  "name": "Dragon pickaxe",
+  "members": true,
+  "examine": "If rocks could feel fear, they'd fear this.",
+  "highAlch": 58770
+ },
+ {
+  "id": 1038,
+  "name": "Red partyhat",
+  "members": false,
+  "examine": "A nice hat from a cracker.",
+  "highAlch": 0
+ },
+ {
+  "id": 1042,
+  "name": "Blue partyhat",
+  "members": false,
+  "examine": "A nice hat from a cracker.",
+  "highAlch": 0
+ },
+ {
+  "id": 3000,
+  "name": "Snapdragon",
+  "members": true,
+  "examine": "A powerful herb.",
+  "highAlch": 35
+ },
+ {
+  "id": 8778,
+  "name": "Oak plank",
+  "members": true,
+  "examine": "A plank of sturdy oak.",
+  "highAlch": 150
+ },
+ {
   "id": 4161,
   "name": "Bag of salt",
   "members": true,
   "examine": "A bag of salt.",
   "highAlch": 6
+ },
+ {
+  "id": 1387,
+  "name": "Staff of fire",
+  "members": false,
+  "examine": "A Magical staff.",
+  "highAlch": 900
+ },
+ {
+  "id": 6739,
+  "name": "Dragon axe",
+  "members": true,
+  "examine": "A very powerful axe.",
+  "highAlch": 33000
+ },
+ {
+  "id": 4675,
+  "name": "Ancient staff",
+  "members": true,
+  "examine": "A magical staff of ancient origin...",
+  "highAlch": 60000
+ },
+ {
+  "id": 1163,
+  "name": "Rune full helm",
+  "members": false,
+  "examine": "A full face helmet.",
+  "highAlch": 21120
+ },
+ {
+  "id": 11230,
+  "name": "Dragon dart",
+  "members": true,
+  "examine": "A deadly throwing dart with a dragon tip.",
+  "highAlch": 300
+ },
+ {
+  "id": 11832,
+  "name": "Bandos chestplate",
+  "members": true,
+  "examine": "A sturdy chestplate.",
+  "highAlch": 174006
+ },
+ {
+  "id": 1521,
+  "name": "Oak logs",
+  "members": false,
+  "examine": "Logs cut from an oak tree.",
+  "highAlch": 12
+ },
+ {
+  "id": 315,
+  "name": "Shrimps",
+  "members": false,
+  "examine": "Some nicely cooked shrimp.",
+  "highAlch": 3
+ },
+ {
+  "id": 373,
+  "name": "Swordfish",
+  "members": false,
+  "examine": "I'd better be careful eating this!",
+  "highAlch": 48
+ },
+ {
+  "id": 1777,
+  "name": "Bow string",
+  "members": true,
+  "examine": "I need a bow stave to attach this to.",
+  "highAlch": 6
+ },
+ {
+  "id": 19493,
+  "name": "Zenyte",
+  "members": true,
+  "examine": "This looks valuable.",
+  "highAlch": 45000
+ },
+ {
+  "id": 440,
+  "name": "Iron ore",
+  "members": false,
+  "examine": "This needs refining.",
+  "highAlch": 10
+ },
+ {
+  "id": 1897,
+  "name": "Chocolate cake",
+  "members": false,
+  "examine": "This looks very tasty.",
+  "highAlch": 42
+ },
+ {
+  "id": 1965,
+  "name": "Cabbage",
+  "members": false,
+  "examine": "Yuck I don't like cabbage.",
+  "highAlch": 0
+ },
+ {
+  "id": 12695,
+  "name": "Super combat potion(4)",
+  "members": true,
+  "examine": "4 doses of super combat potion.",
+  "highAlch": 150
+ },
+ {
+  "id": 453,
+  "name": "Coal",
+  "members": false,
+  "examine": "Hmm a non-renewable energy source!",
+  "highAlch": 27
+ },
+ {
+  "id": 2301,
+  "name": "Pineapple pizza",
+  "members": true,
+  "examine": "A tropicana pizza.",
+  "highAlch": 60
+ },
+ {
+  "id": 5341,
+  "name": "Rake",
+  "members": true,
+  "examine": "Use this to clear weeds.",
+  "highAlch": 3
+ },
+ {
+  "id": 1917,
+  "name": "Beer",
+  "members": false,
+  "examine": "A glass of frothy ale.",
+  "highAlch": 1
+ },
+ {
+  "id": 1963,
+  "name": "Banana",
+  "members": false,
+  "examine": "Mmm this looks tasty.",
+  "highAlch": 1
+ },
+ {
+  "id": 225,
+  "name": "Limpwurt root",
+  "members": false,
+  "examine": "The root of a limpwurt plant.",
+  "highAlch": 4
+ },
+ {
+  "id": 3024,
+  "name": "Super restore(4)",
+  "members": true,
+  "examine": "4 doses of super restore potion.",
+  "highAlch": 180
+ },
+ {
+  "id": 329,
+  "name": "Salmon",
+  "members": false,
+  "examine": "Some nicely cooked salmon.",
+  "highAlch": 18
+ },
+ {
+  "id": 1603,
+  "name": "Ruby",
+  "members": false,
+  "examine": "This looks valuable.",
+  "highAlch": 600
+ },
+ {
+  "id": 1515,
+  "name": "Yew logs",
+  "members": false,
+  "examine": "Logs cut from a yew tree.",
+  "highAlch": 96
+ },
+ {
+  "id": 2503,
+  "name": "Black d'hide body",
+  "members": true,
+  "examine": "Made from 100% real dragonhide.",
+  "highAlch": 8088
  }
 ]

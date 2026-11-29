@@ -139,12 +139,39 @@ public class GameLogicTest
 	public void pixelGame()
 	{
 		PixelGame game = new PixelGame(DATA.getPixelItems().get(0), new ArrayList<>());
-		assertEquals(9, game.blockSize());
-		assertFalse(game.guess("Shark"));
 		assertEquals(6, game.blockSize());
+		assertFalse(game.guess("Shark"));
+		assertEquals(5, game.blockSize());
 		assertTrue(game.guess(game.getAnswer().getName().toUpperCase()));
 		assertTrue(game.isSolved());
 		assertEquals(1, game.blockSize());
+	}
+
+	@Test
+	public void monsterHints()
+	{
+		MonsterdleGame game = new MonsterdleGame(find("Abyssal demon"), DATA.getMonsters(), new ArrayList<>());
+		assertFalse(game.showExamineHint());
+		game.guess("Goblin");
+		game.guess("Cow");
+		game.guess("Chicken");
+		assertTrue(game.showExamineHint());
+		assertFalse(game.showLetterHint());
+		assertFalse(game.maskedExamine(), game.maskedExamine().toLowerCase().contains("abyssal"));
+		game.guess("Imp");
+		game.guess("Man");
+		assertTrue(game.showLetterHint());
+		assertEquals("Starts with \"A\"", game.letterHint());
+	}
+
+	@Test
+	public void addingContentKeepsEarlierDays()
+	{
+		// Day N plays entry N-1, so appending to a pool never moves an earlier day.
+		DailyPuzzle d = new DailyPuzzle(DATA, 1);
+		assertEquals(DATA.getBoards().get(0), d.getBoard());
+		assertEquals(DATA.getMonsters().get(0), d.getMonster());
+		assertEquals(DATA.getPixelItems().get(0), d.getPixelItem());
 	}
 
 	@Test

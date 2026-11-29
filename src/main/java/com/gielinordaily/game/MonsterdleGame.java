@@ -2,11 +2,13 @@ package com.gielinordaily.game;
 
 import com.gielinordaily.data.Monster;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.regex.Pattern;
 import lombok.Value;
 
 /** Stage 3: find the monster using attribute feedback. */
@@ -61,6 +63,11 @@ public class MonsterdleGame
 		return name == null ? null : byName.get(name.trim());
 	}
 
+	public Collection<Monster> allMonsters()
+	{
+		return byName.values();
+	}
+
 	public List<String> names()
 	{
 		return new ArrayList<>(byName.keySet());
@@ -100,6 +107,47 @@ public class MonsterdleGame
 	public int guessCount()
 	{
 		return guesses.size();
+	}
+
+	public int misses()
+	{
+		return isSolved() ? guesses.size() - 1 : guesses.size();
+	}
+
+	/** Misses needed before the examine hint shows. */
+	public static final int EXAMINE_HINT_AFTER = 3;
+	/** Misses needed before the first-letter hint shows. */
+	public static final int LETTER_HINT_AFTER = 5;
+
+	public boolean showExamineHint()
+	{
+		return misses() >= EXAMINE_HINT_AFTER || isFinished();
+	}
+
+	public boolean showLetterHint()
+	{
+		return misses() >= LETTER_HINT_AFTER || isFinished();
+	}
+
+	/** The answer's examine text with its name blanked out, so the hint doesn't give it away. */
+	public String maskedExamine()
+	{
+		String text = answer.getExamine() == null ? "" : answer.getExamine();
+		String name = answer.getName();
+		text = text.replaceAll("(?i)" + Pattern.quote(name), "???");
+		for (String word : name.split("[\\s-]+"))
+		{
+			if (word.length() > 3 && !word.equalsIgnoreCase("the"))
+			{
+				text = text.replaceAll("(?i)\\b" + Pattern.quote(word) + "\\b", "???");
+			}
+		}
+		return text;
+	}
+
+	public String letterHint()
+	{
+		return "Starts with \"" + answer.getName().charAt(0) + "\"";
 	}
 
 	/** @return false if the name isn't a known monster, was already guessed, or the stage is over. */

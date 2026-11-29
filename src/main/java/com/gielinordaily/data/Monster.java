@@ -14,4 +14,5 @@ public class Monster
 	private String type;
 	private boolean members;
 	private int year;
+	private String examine;
 }

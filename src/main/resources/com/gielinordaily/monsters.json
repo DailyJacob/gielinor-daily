@@ -1,128 +1,25 @@
 [
  {
-  "name": "Goblin",
-  "combat": 2,
+  "name": "Kree'arra",
+  "combat": 580,
   "regions": [
-   "Misthalin",
    "Asgarnia"
   ],
   "styles": [
-   "Melee"
+   "Magic",
+   "Ranged"
   ],
   "slayer": 1,
   "type": "None",
-  "members": false,
-  "year": 2001
+  "members": true,
+  "year": 2013,
+  "examine": "Graceful avatar of Armadyl."
  },
  {
-  "name": "Cow",
-  "combat": 2,
+  "name": "Lizardman shaman",
+  "combat": 150,
   "regions": [
-   "Misthalin",
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Chicken",
-  "combat": 1,
-  "regions": [
-   "Misthalin",
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Man",
-  "combat": 2,
-  "regions": [
-   "Misthalin",
-   "Asgarnia",
-   "Kandarin",
    "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Giant rat",
-  "combat": 3,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Rat",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Imp",
-  "combat": 2,
-  "regions": [
-   "Misthalin",
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Demon",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Dark wizard",
-  "combat": 7,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Al Kharid warrior",
-  "combat": 9,
-  "regions": [
-   "Desert"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Barbarian",
-  "combat": 8,
-  "regions": [
-   "Misthalin"
   ],
   "styles": [
    "Melee",
@@ -130,47 +27,15 @@
   ],
   "slayer": 1,
   "type": "None",
-  "members": false,
-  "year": 2007
+  "members": true,
+  "year": 2016,
+  "examine": "A mystic from a race created during the darker days of Kourend."
  },
  {
-  "name": "Hill Giant",
-  "combat": 28,
+  "name": "TzHaar-Ket",
+  "combat": 149,
   "regions": [
-   "Misthalin",
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Moss giant",
-  "combat": 42,
-  "regions": [
-   "Misthalin",
-   "Karamja",
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Fire giant",
-  "combat": 86,
-  "regions": [
-   "Karamja",
-   "Kandarin",
-   "Kourend"
+   "Karamja"
   ],
   "styles": [
    "Melee"
@@ -178,22 +43,42 @@
   "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2002
+  "year": 2005,
+  "examine": "Must be a guard or something."
  },
  {
-  "name": "Ice giant",
-  "combat": 53,
+  "name": "Scurrius",
+  "combat": 200,
   "regions": [
-   "Asgarnia",
+   "Misthalin"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Rat",
+  "members": true,
+  "year": 2024,
+  "examine": "You're never more than six feet away from one."
+ },
+ {
+  "name": "Venenatis",
+  "combat": 464,
+  "regions": [
    "Wilderness"
   ],
   "styles": [
-   "Melee"
+   "Magic",
+   "Melee",
+   "Ranged"
   ],
   "slayer": 1,
   "type": "None",
-  "members": false,
-  "year": 2001
+  "members": true,
+  "year": 2014,
+  "examine": "That'll get your arachnophobia going..."
  },
  {
   "name": "Ice warrior",
@@ -208,12 +93,93 @@
   "slayer": 1,
   "type": "None",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "A cold-hearted elemental warrior."
  },
  {
-  "name": "Hobgoblin",
-  "combat": 28,
+  "name": "Giant rat",
+  "combat": 3,
   "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Rat",
+  "members": false,
+  "year": 2001,
+  "examine": "Overgrown vermin."
+ },
+ {
+  "name": "Grizzly bear",
+  "combat": 21,
+  "regions": [
+   "Misthalin",
+   "Kandarin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "Eek! A bear!"
+ },
+ {
+  "name": "Sand Crab",
+  "combat": 15,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2016,
+  "examine": "No one likes crabs..."
+ },
+ {
+  "name": "Bryophyta",
+  "combat": 128,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2018,
+  "examine": "This is what organic growth looks like!"
+ },
+ {
+  "name": "Revenant knight",
+  "combat": 126,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Undead",
+  "members": true,
+  "year": 2017,
+  "examine": "The ghost of a knight slain long ago."
+ },
+ {
+  "name": "Chicken",
+  "combat": 1,
+  "regions": [
+   "Misthalin",
    "Asgarnia"
   ],
   "styles": [
@@ -222,7 +188,119 @@
   "slayer": 1,
   "type": "None",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "Yep. Definitely a chicken."
+ },
+ {
+  "name": "Barbarian",
+  "combat": 8,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2007,
+  "examine": "Don't let her arm-wrestle you for money."
+ },
+ {
+  "name": "K'ril Tsutsaroth",
+  "combat": 650,
+  "regions": [
+   "Asgarnia"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Demon",
+  "members": true,
+  "year": 2013,
+  "examine": "A servant of the god Zamorak."
+ },
+ {
+  "name": "Sarachnis",
+  "combat": 318,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2019,
+  "examine": "I'm going to need a really big newspaper..."
+ },
+ {
+  "name": "General Graardor",
+  "combat": 624,
+  "regions": [
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2013,
+  "examine": "A huge war chief."
+ },
+ {
+  "name": "Dust devil",
+  "combat": 93,
+  "regions": [
+   "Desert",
+   "Kourend"
+  ],
+  "styles": [
+   "Ranged"
+  ],
+  "slayer": 65,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "The vacuumed face of evil."
+ },
+ {
+  "name": "TzKal-Zuk",
+  "combat": 1400,
+  "regions": [
+   "Karamja"
+  ],
+  "styles": [
+   "Magic",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2017,
+  "examine": "An ancient adversary to the TzHaar."
+ },
+ {
+  "name": "Ice troll",
+  "combat": 120,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "Brrrrr...he must be cold!"
  },
  {
   "name": "Skeleton",
@@ -237,7 +315,195 @@
   "slayer": 1,
   "type": "Undead",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "Could do with gaining a few pounds."
+ },
+ {
+  "name": "Scorpia",
+  "combat": 225,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "Queen of the Scorpions."
+ },
+ {
+  "name": "Guard",
+  "combat": 21,
+  "regions": [
+   "Misthalin",
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "He tries to keep order around here."
+ },
+ {
+  "name": "Giant spider",
+  "combat": 2,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "I think this spider has been genetically modified."
+ },
+ {
+  "name": "Cow",
+  "combat": 2,
+  "regions": [
+   "Misthalin",
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "Converts grass to beef."
+ },
+ {
+  "name": "Hydra",
+  "combat": 194,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Magic",
+   "Ranged"
+  ],
+  "slayer": 95,
+  "type": "Dragon",
+  "members": true,
+  "year": 2019,
+  "examine": "A ferocious Hydra!"
+ },
+ {
+  "name": "Dagannoth",
+  "combat": 74,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2004,
+  "examine": "A horror from the ocean depths..."
+ },
+ {
+  "name": "Crawling Hand",
+  "combat": 7,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 5,
+  "type": "Undead",
+  "members": true,
+  "year": 2020,
+  "examine": "Gimmie five.  Actually, don't."
+ },
+ {
+  "name": "Cave kraken",
+  "combat": 127,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 87,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "Kraken' good time!"
+ },
+ {
+  "name": "Verac the Defiled",
+  "combat": 115,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Spectral",
+  "members": true,
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
+ },
+ {
+  "name": "Corrupted Hunllef",
+  "combat": 894,
+  "regions": [
+   "Tirannwn"
+  ],
+  "styles": [
+   "Magic",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2019,
+  "examine": "A deadly predator formed from crystal."
+ },
+ {
+  "name": "Unicorn",
+  "combat": 15,
+  "regions": [
+   "Misthalin",
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "Horse with a horn."
+ },
+ {
+  "name": "Kalphite Worker",
+  "combat": 28,
+  "regions": [
+   "Desert"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Kalphite",
+  "members": true,
+  "year": 2004,
+  "examine": "I don't think insect repellent will work..."
  },
  {
   "name": "Zombie",
@@ -252,21 +518,210 @@
   "slayer": 1,
   "type": "Undead",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "Dead man walking."
  },
  {
-  "name": "Ghost",
-  "combat": 19,
+  "name": "Kalphite Soldier",
+  "combat": 85,
   "regions": [
-   "Misthalin"
+   "Desert"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
+  "type": "Kalphite",
+  "members": true,
+  "year": 2004,
+  "examine": "I don't think insect repellent will work..."
+ },
+ {
+  "name": "Banshee",
+  "combat": 23,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 15,
   "type": "Undead",
+  "members": true,
+  "year": 2005,
+  "examine": "A tortured screaming soul."
+ },
+ {
+  "name": "Dark wizard",
+  "combat": 7,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 1,
+  "type": "None",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "He works evil magic."
+ },
+ {
+  "name": "Basilisk",
+  "combat": 61,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 40,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "The eyes of evil."
+ },
+ {
+  "name": "Pyrefiend",
+  "combat": 43,
+  "regions": [
+   "Fremennik",
+   "Kourend"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 30,
+  "type": "Demon",
+  "members": true,
+  "year": 2005,
+  "examine": "A small fire demon."
+ },
+ {
+  "name": "Drake",
+  "combat": 192,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Ranged"
+  ],
+  "slayer": 84,
+  "type": "Dragon",
+  "members": true,
+  "year": 2019,
+  "examine": "A dragon-like creature with no wings."
+ },
+ {
+  "name": "Araxxor",
+  "combat": 890,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 92,
+  "type": "None",
+  "members": true,
+  "year": 2024,
+  "examine": "A seriously scary spider."
+ },
+ {
+  "name": "Kraken",
+  "combat": 291,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 87,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "We'll fight, until world's end."
+ },
+ {
+  "name": "Rock Crab",
+  "combat": 13,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2004,
+  "examine": "No one likes crabs..."
+ },
+ {
+  "name": "Al Kharid warrior",
+  "combat": 9,
+  "regions": [
+   "Desert"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "Part of Al Kharid's elite fighting force."
+ },
+ {
+  "name": "Obor",
+  "combat": 106,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2016,
+  "examine": "He looks very dangerous."
+ },
+ {
+  "name": "Demonic gorilla",
+  "combat": 275,
+  "regions": [
+   "Karamja"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Demon",
+  "members": true,
+  "year": 2016,
+  "examine": "One of Glough's demonic creations."
+ },
+ {
+  "name": "Elvarg",
+  "combat": 83,
+  "regions": [
+   "Karamja"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "Roar! A dragon!"
  },
  {
   "name": "Lesser demon",
@@ -282,7 +737,8 @@
   "slayer": 1,
   "type": "Demon",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "Lesser, but still pretty big."
  },
  {
   "name": "Greater demon",
@@ -298,38 +754,69 @@
   "slayer": 1,
   "type": "Demon",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "&bull; Big, red, and incredibly evil.&bull; Big, purple, and incredibly evil."
  },
  {
-  "name": "Black demon",
-  "combat": 172,
+  "name": "Vet'ion",
+  "combat": 454,
   "regions": [
-   "Asgarnia",
-   "Karamja",
-   "Kourend"
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Undead",
+  "members": true,
+  "year": 2014,
+  "examine": "Only the true lord & king of the lands can lift his burden."
+ },
+ {
+  "name": "Vyrewatch",
+  "combat": 87,
+  "regions": [
+   "Morytania"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
-  "type": "Demon",
+  "type": "Vampyre",
   "members": true,
-  "year": 2002
+  "year": 2018,
+  "examine": "An evil, bloodsucking vampyre."
  },
  {
-  "name": "Abyssal demon",
-  "combat": 124,
+  "name": "Gargoyle",
+  "combat": 111,
   "regions": [
-   "Morytania",
-   "Kourend"
+   "Morytania"
   ],
   "styles": [
    "Melee"
   ],
-  "slayer": 85,
-  "type": "Demon",
+  "slayer": 75,
+  "type": "Golem",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "Flies like a rock."
+ },
+ {
+  "name": "Ahrim the Blighted",
+  "combat": 98,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 1,
+  "type": "Spectral",
+  "members": true,
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
  },
  {
   "name": "Aberrant spectre",
@@ -345,21 +832,279 @@
   "slayer": 60,
   "type": "Undead",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "A very smelly ghost."
  },
  {
-  "name": "Gargoyle",
-  "combat": 111,
+  "name": "Torag the Corrupted",
+  "combat": 115,
   "regions": [
    "Morytania"
   ],
   "styles": [
    "Melee"
   ],
-  "slayer": 75,
-  "type": "Golem",
+  "slayer": 1,
+  "type": "Spectral",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
+ },
+ {
+  "name": "Ankou",
+  "combat": 75,
+  "regions": [
+   "Misthalin",
+   "Kourend",
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Undead",
+  "members": false,
+  "year": 2006,
+  "examine": "A boney ghost."
+ },
+ {
+  "name": "The Nightmare",
+  "combat": 814,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2020,
+  "examine": "Sweet dreams are most definitely not made of this."
+ },
+ {
+  "name": "Lava dragon",
+  "combat": 252,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2014,
+  "examine": "It's dripping with molten lava."
+ },
+ {
+  "name": "Dharok the Wretched",
+  "combat": 115,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Spectral",
+  "members": true,
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
+ },
+ {
+  "name": "Bronze dragon",
+  "combat": 131,
+  "regions": [
+   "Karamja",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2005,
+  "examine": "Its scales seem to be made of bronze."
+ },
+ {
+  "name": "Hobgoblin",
+  "combat": 28,
+  "regions": [
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "An ugly, smelly creature."
+ },
+ {
+  "name": "TzTok-Jad",
+  "combat": 702,
+  "regions": [
+   "Karamja"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "This is going to hurt..."
+ },
+ {
+  "name": "Skeletal Wyvern",
+  "combat": 140,
+  "regions": [
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 72,
+  "type": "Dragon",
+  "members": true,
+  "year": 2005,
+  "examine": "A very dangerous pile of animated wyvern bones."
+ },
+ {
+  "name": "Moss giant",
+  "combat": 42,
+  "regions": [
+   "Misthalin",
+   "Karamja",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "His beard seems to have a life of its own."
+ },
+ {
+  "name": "King Black Dragon",
+  "combat": 276,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2002,
+  "examine": "One of the biggest, meanest dragons around."
+ },
+ {
+  "name": "Dagannoth Rex",
+  "combat": 303,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "Firstborn of the legendary dagannoth kings."
+ },
+ {
+  "name": "Chaos Elemental",
+  "combat": 305,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2006,
+  "examine": "pUre A cHaOs of crEatuRe!"
+ },
+ {
+  "name": "Karil the Tainted",
+  "combat": 98,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Spectral",
+  "members": true,
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
+ },
+ {
+  "name": "Fire giant",
+  "combat": 86,
+  "regions": [
+   "Karamja",
+   "Kandarin",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2002,
+  "examine": "A very large elemental adversary."
+ },
+ {
+  "name": "Revenant dragon",
+  "combat": 135,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Undead",
+  "members": true,
+  "year": 2017,
+  "examine": "The ghost of a dragon slain long ago."
+ },
+ {
+  "name": "Elf Warrior",
+  "combat": 108,
+  "regions": [
+   "Tirannwn"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "I don't want to get on the wrong side of him."
  },
  {
   "name": "Nechryael",
@@ -374,222 +1119,39 @@
   "slayer": 80,
   "type": "Demon",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "An evil death demon."
  },
  {
-  "name": "Bloodveld",
-  "combat": 76,
+  "name": "Goblin",
+  "combat": 2,
   "regions": [
-   "Morytania",
-   "Kandarin",
-   "Kourend"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 50,
-  "type": "Demon",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Crawling Hand",
-  "combat": 7,
-  "regions": [
-   "Morytania"
+   "Misthalin",
+   "Asgarnia"
   ],
   "styles": [
    "Melee"
   ],
-  "slayer": 5,
-  "type": "Undead",
-  "members": true,
-  "year": 2020
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "An ugly green creature."
  },
  {
-  "name": "Banshee",
-  "combat": 23,
+  "name": "Mountain troll",
+  "combat": 69,
   "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 15,
-  "type": "Undead",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Cave crawler",
-  "combat": 23,
-  "regions": [
-   "Fremennik"
+   "Asgarnia"
   ],
   "styles": [
    "Melee"
   ],
-  "slayer": 10,
+  "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2005
- },
- {
-  "name": "Rockslug",
-  "combat": 29,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 20,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Cockatrice",
-  "combat": 37,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 25,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Pyrefiend",
-  "combat": 43,
-  "regions": [
-   "Fremennik",
-   "Kourend"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 30,
-  "type": "Demon",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Basilisk",
-  "combat": 61,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 40,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Jelly",
-  "combat": 78,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 52,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Turoth",
-  "combat": 83,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 55,
-  "type": "Leafy",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Kurask",
-  "combat": 106,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 70,
-  "type": "Leafy",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Cave horror",
-  "combat": 80,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 58,
-  "type": "None",
-  "members": true,
-  "year": 2006
- },
- {
-  "name": "Dust devil",
-  "combat": 93,
-  "regions": [
-   "Desert",
-   "Kourend"
-  ],
-  "styles": [
-   "Ranged"
-  ],
-  "slayer": 65,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Smoke devil",
-  "combat": 160,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 93,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Dark beast",
-  "combat": 182,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 90,
-  "type": "None",
-  "members": true,
-  "year": 2005
+  "year": 2004,
+  "examine": "Small for a troll but mean and ugly."
  },
  {
   "name": "Hellhound",
@@ -606,7 +1168,306 @@
   "slayer": 1,
   "type": "Demon",
   "members": true,
-  "year": 2002
+  "year": 2002,
+  "examine": "Hello, nice doggy..."
+ },
+ {
+  "name": "Skotizo",
+  "combat": 321,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Demon",
+  "members": true,
+  "year": 2016,
+  "examine": "A darkly altared demon."
+ },
+ {
+  "name": "Smoke devil",
+  "combat": 160,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 93,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "Stay away from smoke, kids."
+ },
+ {
+  "name": "Zulrah",
+  "combat": 725,
+  "regions": [
+   "Tirannwn"
+  ],
+  "styles": [
+   "Magic",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2015,
+  "examine": "The green hooded serpent of the poison waste."
+ },
+ {
+  "name": "Wyrm",
+  "combat": 97,
+  "regions": [
+   "Kourend"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 62,
+  "type": "Dragon",
+  "members": true,
+  "year": 2019,
+  "examine": "Don't let it wyrm its way in."
+ },
+ {
+  "name": "Werewolf",
+  "combat": 88,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2007,
+  "examine": "Eek! A werewolf!"
+ },
+ {
+  "name": "Ghost",
+  "combat": 19,
+  "regions": [
+   "Misthalin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Undead",
+  "members": false,
+  "year": 2001,
+  "examine": "Eeek! A ghost!"
+ },
+ {
+  "name": "Crazy archaeologist",
+  "combat": 204,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "When academics go bad..."
+ },
+ {
+  "name": "Abyssal demon",
+  "combat": 124,
+  "regions": [
+   "Morytania",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 85,
+  "type": "Demon",
+  "members": true,
+  "year": 2005,
+  "examine": "A denizen of the Abyss!"
+ },
+ {
+  "name": "Rockslug",
+  "combat": 29,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 20,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "The slime of evil."
+ },
+ {
+  "name": "Corporeal Beast",
+  "combat": 785,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "A vision of supernatural horror."
+ },
+ {
+  "name": "Iron dragon",
+  "combat": 189,
+  "regions": [
+   "Karamja",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2005,
+  "examine": "Its scales seem to be made of iron."
+ },
+ {
+  "name": "Ghoul",
+  "combat": 42,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2004,
+  "examine": "It's totally savage."
+ },
+ {
+  "name": "Cave horror",
+  "combat": 80,
+  "regions": [
+   "Morytania"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 58,
+  "type": "None",
+  "members": true,
+  "year": 2006,
+  "examine": "A horrible, emaciated ape like creature with beady red eyes."
+ },
+ {
+  "name": "Green dragon",
+  "combat": 79,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2004,
+  "examine": "Must be related to Elvarg."
+ },
+ {
+  "name": "Bloodveld",
+  "combat": 76,
+  "regions": [
+   "Morytania",
+   "Kandarin",
+   "Kourend"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 50,
+  "type": "Demon",
+  "members": true,
+  "year": 2005,
+  "examine": "The tongue of evil."
+ },
+ {
+  "name": "Black Knight",
+  "combat": 33,
+  "regions": [
+   "Asgarnia"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "A dark-hearted knight."
+ },
+ {
+  "name": "Chaos Fanatic",
+  "combat": 202,
+  "regions": [
+   "Wilderness"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2014,
+  "examine": "Someone should get out of the lab once in a while..."
+ },
+ {
+  "name": "Dark beast",
+  "combat": 182,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Magic",
+   "Melee"
+  ],
+  "slayer": 90,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "From a darker dimension."
+ },
+ {
+  "name": "Man",
+  "combat": 2,
+  "regions": [
+   "Misthalin",
+   "Asgarnia",
+   "Kandarin",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "One of Gielinor's many citizens."
  },
  {
   "name": "Blue dragon",
@@ -622,21 +1483,53 @@
   "slayer": 1,
   "type": "Dragon",
   "members": true,
-  "year": 2002
+  "year": 2002,
+  "examine": "A mother dragon."
  },
  {
-  "name": "Green dragon",
-  "combat": 79,
+  "name": "Cockatrice",
+  "combat": 37,
   "regions": [
-   "Wilderness"
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 25,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "The winged reptile."
+ },
+ {
+  "name": "Jelly",
+  "combat": 78,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Magic"
+  ],
+  "slayer": 52,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "Looks scared to see me."
+ },
+ {
+  "name": "Scorpion",
+  "combat": 14,
+  "regions": [
+   "Desert"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2004
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "An extremely vicious scorpion."
  },
  {
   "name": "Red dragon",
@@ -650,67 +1543,8 @@
   "slayer": 1,
   "type": "Dragon",
   "members": true,
-  "year": 2002
- },
- {
-  "name": "Black dragon",
-  "combat": 227,
-  "regions": [
-   "Asgarnia",
-   "Wilderness"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2002
- },
- {
-  "name": "Bronze dragon",
-  "combat": 131,
-  "regions": [
-   "Karamja",
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Iron dragon",
-  "combat": 189,
-  "regions": [
-   "Karamja",
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Steel dragon",
-  "combat": 246,
-  "regions": [
-   "Karamja",
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2005
+  "year": 2002,
+  "examine": "A big powerful dragon."
  },
  {
   "name": "Mithril dragon",
@@ -725,11 +1559,12 @@
   "slayer": 1,
   "type": "Dragon",
   "members": true,
-  "year": 2007
+  "year": 2007,
+  "examine": "Experimenting with mithril gone bad!"
  },
  {
-  "name": "Lava dragon",
-  "combat": 252,
+  "name": "Mammoth",
+  "combat": 80,
   "regions": [
    "Wilderness"
   ],
@@ -737,52 +1572,57 @@
    "Melee"
   ],
   "slayer": 1,
-  "type": "Dragon",
+  "type": "None",
   "members": true,
-  "year": 2014
+  "year": 2014,
+  "examine": "A woolly, elephantine monster."
  },
  {
-  "name": "Skeletal Wyvern",
-  "combat": 140,
+  "name": "Commander Zilyana",
+  "combat": 596,
   "regions": [
    "Asgarnia"
   ],
   "styles": [
-   "Melee",
-   "Ranged"
+   "Magic",
+   "Melee"
   ],
-  "slayer": 72,
-  "type": "Dragon",
+  "slayer": 1,
+  "type": "None",
   "members": true,
-  "year": 2005
+  "year": 2013,
+  "examine": "Commander of Saradomin's forces."
  },
  {
-  "name": "Kalphite Worker",
-  "combat": 28,
+  "name": "Wolf",
+  "combat": 11,
   "regions": [
-   "Desert"
+   "Asgarnia",
+   "Fremennik"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
-  "type": "Kalphite",
-  "members": true,
-  "year": 2004
+  "type": "None",
+  "members": false,
+  "year": 2006,
+  "examine": "Not man's best friend."
  },
  {
-  "name": "Kalphite Soldier",
-  "combat": 85,
+  "name": "Guthan the Infested",
+  "combat": 115,
   "regions": [
-   "Desert"
+   "Morytania"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
-  "type": "Kalphite",
+  "type": "Spectral",
   "members": true,
-  "year": 2004
+  "year": 2005,
+  "examine": "A vengeful spirit corrupted by dark magic."
  },
  {
   "name": "Kalphite Queen",
@@ -798,50 +1638,101 @@
   "slayer": 1,
   "type": "Kalphite",
   "members": true,
-  "year": 2004
+  "year": 2004,
+  "examine": "I don't think insect repellent will work..."
  },
  {
-  "name": "Dagannoth",
-  "combat": 74,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2004
- },
- {
-  "name": "Dagannoth Rex",
-  "combat": 303,
+  "name": "Kurask",
+  "combat": 106,
   "regions": [
    "Fremennik"
   ],
   "styles": [
    "Melee"
   ],
-  "slayer": 1,
-  "type": "None",
+  "slayer": 70,
+  "type": "Leafy",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "Large, heavy, with sharp things attached to its head."
  },
  {
-  "name": "Dagannoth Prime",
-  "combat": 303,
+  "name": "Hill Giant",
+  "combat": 28,
   "regions": [
-   "Fremennik"
+   "Misthalin",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": false,
+  "year": 2001,
+  "examine": "A very large foe."
+ },
+ {
+  "name": "Spiritual mage",
+  "combat": 121,
+  "regions": [
+   "Asgarnia"
   ],
   "styles": [
    "Magic"
   ],
-  "slayer": 1,
-  "type": "None",
+  "slayer": 83,
+  "type": "Spectral",
   "members": true,
-  "year": 2005
+  "year": 2013,
+  "examine": "A deadly servant of Zamorak."
+ },
+ {
+  "name": "Tormented Demon",
+  "combat": 450,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Demon",
+  "members": true,
+  "year": 2024,
+  "examine": "Lucien must be incredibly powerful if he can bind such demons to his will."
+ },
+ {
+  "name": "Black demon",
+  "combat": 172,
+  "regions": [
+   "Asgarnia",
+   "Karamja",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Demon",
+  "members": true,
+  "year": 2002,
+  "examine": "A big, scary, jet-black demon."
+ },
+ {
+  "name": "Turoth",
+  "combat": 83,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 55,
+  "type": "Leafy",
+  "members": true,
+  "year": 2005,
+  "examine": "It's one small leg short!"
  },
  {
   "name": "Dagannoth Supreme",
@@ -855,109 +1746,12 @@
   "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2005
+  "year": 2005,
+  "examine": "The dagannoth king responsible for the death of the Bukalla."
  },
  {
-  "name": "Rock Crab",
-  "combat": 13,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2004
- },
- {
-  "name": "Sand Crab",
-  "combat": 15,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2016
- },
- {
-  "name": "Ghoul",
-  "combat": 42,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2004
- },
- {
-  "name": "Werewolf",
-  "combat": 88,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2007
- },
- {
-  "name": "Vyrewatch",
-  "combat": 87,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Vampyre",
-  "members": true,
-  "year": 2018
- },
- {
-  "name": "Scorpion",
-  "combat": 14,
-  "regions": [
-   "Desert"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Ogre",
-  "combat": 53,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2002
- },
- {
-  "name": "Mountain troll",
-  "combat": 69,
+  "name": "Giant Mole",
+  "combat": 230,
   "regions": [
    "Asgarnia"
   ],
@@ -967,184 +1761,8 @@
   "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2004
- },
- {
-  "name": "Ice troll",
-  "combat": 120,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Cyclops",
-  "combat": 56,
-  "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2006
- },
- {
-  "name": "Demonic gorilla",
-  "combat": 275,
-  "regions": [
-   "Karamja"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Demon",
-  "members": true,
-  "year": 2016
- },
- {
-  "name": "TzHaar-Ket",
-  "combat": 149,
-  "regions": [
-   "Karamja"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "TzTok-Jad",
-  "combat": 702,
-  "regions": [
-   "Karamja"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "TzKal-Zuk",
-  "combat": 1400,
-  "regions": [
-   "Karamja"
-  ],
-  "styles": [
-   "Magic",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2017
- },
- {
-  "name": "Elf Warrior",
-  "combat": 108,
-  "regions": [
-   "Tirannwn"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Zulrah",
-  "combat": 725,
-  "regions": [
-   "Tirannwn"
-  ],
-  "styles": [
-   "Magic",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2015
- },
- {
-  "name": "Corrupted Hunllef",
-  "combat": 894,
-  "regions": [
-   "Tirannwn"
-  ],
-  "styles": [
-   "Magic",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Vorkath",
-  "combat": 732,
-  "regions": [
-   "Fremennik"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Dragon",
-  "members": true,
-  "year": 2018
- },
- {
-  "name": "Kraken",
-  "combat": 291,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 87,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Cave kraken",
-  "combat": 127,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 87,
-  "type": "None",
-  "members": true,
-  "year": 2014
+  "year": 2006,
+  "examine": "Holy Mole-y!"
  },
  {
   "name": "Cerberus",
@@ -1160,130 +1778,44 @@
   "slayer": 91,
   "type": "Demon",
   "members": true,
-  "year": 2015
+  "year": 2015,
+  "examine": "A three-headed gigantic hound. Guardian of the River of Souls."
  },
  {
-  "name": "Alchemical Hydra",
-  "combat": 426,
+  "name": "Cave crawler",
+  "combat": 23,
   "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Magic",
-   "Ranged"
-  ],
-  "slayer": 95,
-  "type": "Dragon",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Hydra",
-  "combat": 194,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Magic",
-   "Ranged"
-  ],
-  "slayer": 95,
-  "type": "Dragon",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Drake",
-  "combat": 192,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Ranged"
-  ],
-  "slayer": 84,
-  "type": "Dragon",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Wyrm",
-  "combat": 97,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 62,
-  "type": "Dragon",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Lizardman shaman",
-  "combat": 150,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2016
- },
- {
-  "name": "Skotizo",
-  "combat": 321,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Demon",
-  "members": true,
-  "year": 2016
- },
- {
-  "name": "Sarachnis",
-  "combat": 318,
-  "regions": [
-   "Kourend"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2019
- },
- {
-  "name": "Giant Mole",
-  "combat": 230,
-  "regions": [
-   "Asgarnia"
+   "Fremennik"
   ],
   "styles": [
    "Melee"
   ],
+  "slayer": 10,
+  "type": "None",
+  "members": true,
+  "year": 2005,
+  "examine": "A spiky crawling critter."
+ },
+ {
+  "name": "Dagannoth Prime",
+  "combat": 303,
+  "regions": [
+   "Fremennik"
+  ],
+  "styles": [
+   "Magic"
+  ],
   "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2006
+  "year": 2005,
+  "examine": "A legendary dagannoth king, rumoured to fly on the North winds."
  },
  {
-  "name": "King Black Dragon",
-  "combat": 276,
+  "name": "Black dragon",
+  "combat": 227,
   "regions": [
+   "Asgarnia",
    "Wilderness"
   ],
   "styles": [
@@ -1292,23 +1824,8 @@
   "slayer": 1,
   "type": "Dragon",
   "members": true,
-  "year": 2002
- },
- {
-  "name": "Chaos Elemental",
-  "combat": 305,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2006
+  "year": 2002,
+  "examine": "A fierce dragon with black scales!"
  },
  {
   "name": "Callisto",
@@ -1324,486 +1841,92 @@
   "slayer": 1,
   "type": "None",
   "members": true,
-  "year": 2014
+  "year": 2014,
+  "examine": "I wouldn't want to eat his Porridge."
  },
  {
-  "name": "Venenatis",
-  "combat": 464,
+  "name": "Alchemical Hydra",
+  "combat": 426,
   "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Vet'ion",
-  "combat": 454,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Undead",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Scorpia",
-  "combat": 225,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Chaos Fanatic",
-  "combat": 202,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Crazy archaeologist",
-  "combat": 204,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Revenant knight",
-  "combat": 126,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Undead",
-  "members": true,
-  "year": 2017
- },
- {
-  "name": "Revenant dragon",
-  "combat": 135,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Undead",
-  "members": true,
-  "year": 2017
- },
- {
-  "name": "Corporeal Beast",
-  "combat": 785,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "General Graardor",
-  "combat": 624,
-  "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2013
- },
- {
-  "name": "K'ril Tsutsaroth",
-  "combat": 650,
-  "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Demon",
-  "members": true,
-  "year": 2013
- },
- {
-  "name": "Kree'arra",
-  "combat": 580,
-  "regions": [
-   "Asgarnia"
+   "Kourend"
   ],
   "styles": [
    "Magic",
    "Ranged"
   ],
-  "slayer": 1,
-  "type": "None",
+  "slayer": 95,
+  "type": "Dragon",
   "members": true,
-  "year": 2013
+  "year": 2019,
+  "examine": "A ferocious Alchemical Hydra!"
  },
  {
-  "name": "Commander Zilyana",
-  "combat": 596,
+  "name": "Vorkath",
+  "combat": 732,
   "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2013
- },
- {
-  "name": "Ahrim the Blighted",
-  "combat": 98,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Dharok the Wretched",
-  "combat": 115,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Guthan the Infested",
-  "combat": 115,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Karil the Tainted",
-  "combat": 98,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Torag the Corrupted",
-  "combat": 115,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "Verac the Defiled",
-  "combat": 115,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Spectral",
-  "members": true,
-  "year": 2005
- },
- {
-  "name": "The Nightmare",
-  "combat": 814,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2020
- },
- {
-  "name": "Obor",
-  "combat": 106,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2016
- },
- {
-  "name": "Bryophyta",
-  "combat": 128,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2018
- },
- {
-  "name": "Scurrius",
-  "combat": 200,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "Rat",
-  "members": true,
-  "year": 2024
- },
- {
-  "name": "Elvarg",
-  "combat": 83,
-  "regions": [
-   "Karamja"
-  ],
-  "styles": [
-   "Magic",
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Tormented Demon",
-  "combat": 450,
-  "regions": [
-   "Kandarin"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Demon",
-  "members": true,
-  "year": 2024
- },
- {
-  "name": "Araxxor",
-  "combat": 890,
-  "regions": [
-   "Morytania"
-  ],
-  "styles": [
-   "Magic",
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 92,
-  "type": "None",
-  "members": true,
-  "year": 2024
- },
- {
-  "name": "Spiritual mage",
-  "combat": 121,
-  "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Magic"
-  ],
-  "slayer": 83,
-  "type": "Spectral",
-  "members": true,
-  "year": 2013
- },
- {
-  "name": "Ankou",
-  "combat": 75,
-  "regions": [
-   "Misthalin",
-   "Kourend",
-   "Wilderness"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "Undead",
-  "members": false,
-  "year": 2006
- },
- {
-  "name": "Mammoth",
-  "combat": 80,
-  "regions": [
-   "Wilderness"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": true,
-  "year": 2014
- },
- {
-  "name": "Giant spider",
-  "combat": 2,
-  "regions": [
-   "Misthalin"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Black Knight",
-  "combat": 33,
-  "regions": [
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Guard",
-  "combat": 21,
-  "regions": [
-   "Misthalin",
-   "Asgarnia"
-  ],
-  "styles": [
-   "Melee",
-   "Ranged"
-  ],
-  "slayer": 1,
-  "type": "None",
-  "members": false,
-  "year": 2001
- },
- {
-  "name": "Wolf",
-  "combat": 11,
-  "regions": [
-   "Asgarnia",
    "Fremennik"
   ],
   "styles": [
+   "Magic",
+   "Melee",
+   "Ranged"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2018,
+  "examine": "This won't be fun."
+ },
+ {
+  "name": "Ice giant",
+  "combat": 53,
+  "regions": [
+   "Asgarnia",
+   "Wilderness"
+  ],
+  "styles": [
    "Melee"
   ],
   "slayer": 1,
   "type": "None",
   "members": false,
-  "year": 2006
+  "year": 2001,
+  "examine": "He's got icicles in his beard."
  },
  {
-  "name": "Unicorn",
-  "combat": 15,
+  "name": "Steel dragon",
+  "combat": 246,
+  "regions": [
+   "Karamja",
+   "Kourend"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "Dragon",
+  "members": true,
+  "year": 2005,
+  "examine": "Its scales seem to be made of steel."
+ },
+ {
+  "name": "Ogre",
+  "combat": 53,
+  "regions": [
+   "Kandarin"
+  ],
+  "styles": [
+   "Melee"
+  ],
+  "slayer": 1,
+  "type": "None",
+  "members": true,
+  "year": 2002,
+  "examine": "A large dim looking humanoid."
+ },
+ {
+  "name": "Imp",
+  "combat": 2,
   "regions": [
    "Misthalin",
    "Asgarnia"
@@ -1812,23 +1935,24 @@
    "Melee"
   ],
   "slayer": 1,
-  "type": "None",
+  "type": "Demon",
   "members": false,
-  "year": 2001
+  "year": 2001,
+  "examine": "A cheeky little imp."
  },
  {
-  "name": "Grizzly bear",
-  "combat": 21,
+  "name": "Cyclops",
+  "combat": 56,
   "regions": [
-   "Misthalin",
-   "Kandarin"
+   "Asgarnia"
   ],
   "styles": [
    "Melee"
   ],
   "slayer": 1,
   "type": "None",
-  "members": false,
-  "year": 2001
+  "members": true,
+  "year": 2006,
+  "examine": "A one-eyed man eater."
  }
 ]

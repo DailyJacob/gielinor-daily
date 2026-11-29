@@ -5,17 +5,27 @@ import com.gielinordaily.game.MonsterdleGame;
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;
+import java.awt.Dimension;
 import java.awt.GridLayout;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 import javax.swing.BorderFactory;
 import javax.swing.Box;
 import javax.swing.BoxLayout;
+import javax.swing.DefaultListCellRenderer;
+import javax.swing.DefaultListModel;
+import javax.swing.JButton;
+import javax.swing.JList;
+import javax.swing.JScrollPane;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.SwingConstants;
+import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.ui.FontManager;
 
 /** Stage 3: Monster-dle. */
@@ -26,6 +36,11 @@ class MonsterdlePanel extends JPanel
 	private final JLabel status = Widgets.label("", FontManager.getRunescapeSmallFont(), Palette.MUTED);
 	private final JLabel message = Widgets.label(" ", FontManager.getRunescapeSmallFont(), Palette.PARTIAL);
 	private final JPanel cards = new JPanel();
+	private final JPanel hints = new JPanel();
+	private final DefaultListModel<Monster> browseModel = new DefaultListModel<>();
+	private final JList<Monster> browseList = new JList<>(browseModel);
+	private final JScrollPane browseScroll = new JScrollPane(browseList);
+	private final JButton browseButton = Widgets.button("Show all monsters");
 	private final SuggestField input;
 
 	MonsterdlePanel(MonsterdleGame game, Runnable onChange)
@@ -37,15 +52,68 @@ class MonsterdlePanel extends JPanel
 
 		add(Widgets.label("Monster-dle", FontManager.getRunescapeBoldFont(), Palette.TEXT));
 		add(Widgets.wrapped("Guess the monster. Green is a match, yellow is a partial match, "
-			+ "and arrows point toward the answer.", Palette.MUTED));
+			+ "and arrows point toward the answer. Stuck? Open the monster list.", Palette.MUTED));
 		add(Box.createVerticalStrut(8));
 		add(status);
+		add(Box.createVerticalStrut(4));
+
+		hints.setLayout(new BoxLayout(hints, BoxLayout.Y_AXIS));
+		hints.setOpaque(false);
+		hints.setAlignmentX(Component.LEFT_ALIGNMENT);
+		add(hints);
 		add(Box.createVerticalStrut(4));
 
 		input = new SuggestField("Type a monster name", this::suggest, this::submit);
 		input.setAlignmentX(Component.LEFT_ALIGNMENT);
 		add(input);
 		add(message);
+		add(Box.createVerticalStrut(2));
+
+		browseButton.setAlignmentX(Component.LEFT_ALIGNMENT);
+		browseButton.setMaximumSize(new Dimension(Integer.MAX_VALUE, 24));
+		browseButton.addActionListener(e ->
+		{
+			browseScroll.setVisible(!browseScroll.isVisible());
+			browseButton.setText(browseScroll.isVisible() ? "Hide monster list" : "Show all monsters");
+			revalidate();
+		});
+		add(browseButton);
+		add(Box.createVerticalStrut(2));
+
+		browseList.setBackground(Palette.CARD);
+		browseList.setForeground(Palette.TEXT);
+		browseList.setSelectionBackground(ColorScheme.MEDIUM_GRAY_COLOR);
+		browseList.setFont(FontManager.getRunescapeSmallFont());
+		browseList.setCellRenderer(new DefaultListCellRenderer()
+		{
+			@Override
+			public Component getListCellRendererComponent(JList<?> list, Object value, int index, boolean selected, boolean focus)
+			{
+				Monster m = (Monster) value;
+				super.getListCellRendererComponent(list, "Lv " + m.getCombat() + "   " + m.getName(), index, selected, focus);
+				setBorder(BorderFactory.createEmptyBorder(1, 4, 1, 4));
+				return this;
+			}
+		});
+		browseList.addMouseListener(new MouseAdapter()
+		{
+			@Override
+			public void mouseClicked(MouseEvent e)
+			{
+				Monster m = browseList.getSelectedValue();
+				if (m != null && e.getClickCount() == 2)
+				{
+					submit(m.getName());
+				}
+			}
+		});
+		browseList.setToolTipText("Double-click a monster to guess it");
+		browseScroll.setAlignmentX(Component.LEFT_ALIGNMENT);
+		browseScroll.setBorder(BorderFactory.createLineBorder(ColorScheme.MEDIUM_GRAY_COLOR));
+		browseScroll.setPreferredSize(new Dimension(0, 180));
+		browseScroll.setMaximumSize(new Dimension(Integer.MAX_VALUE, 180));
+		browseScroll.setVisible(false);
+		add(browseScroll);
 		add(Box.createVerticalStrut(4));
 
 		cards.setLayout(new BoxLayout(cards, BoxLayout.Y_AXIS));
@@ -115,6 +183,47 @@ class MonsterdlePanel extends JPanel
 		}
 		input.setEnabled(!done);
 		input.setVisible(!done);
+		browseButton.setVisible(!done);
+		if (done)
+		{
+			browseScroll.setVisible(false);
+		}
+
+		hints.removeAll();
+		if (game.showExamineHint())
+		{
+			hints.add(Widgets.wrapped("Examine: \"" + game.maskedExamine() + "\"", Palette.TEXT));
+		}
+		if (game.showLetterHint() && !done)
+		{
+			hints.add(Widgets.wrapped(game.letterHint(), Palette.TEXT));
+		}
+		if (!done && !game.showExamineHint())
+		{
+			int left = MonsterdleGame.EXAMINE_HINT_AFTER - game.misses();
+			hints.add(Widgets.wrapped("Examine hint in " + left + (left == 1 ? " guess." : " guesses."), Palette.MUTED));
+		}
+		else if (!done && !game.showLetterHint())
+		{
+			int left = MonsterdleGame.LETTER_HINT_AFTER - game.misses();
+			hints.add(Widgets.wrapped("First letter in " + left + (left == 1 ? " guess." : " guesses."), Palette.MUTED));
+		}
+
+		browseModel.clear();
+		List<Monster> all = new ArrayList<>(game.allMonsters());
+		all.sort(Comparator.comparingInt(Monster::getCombat).thenComparing(Monster::getName));
+		List<String> guessedNames = new ArrayList<>();
+		for (Monster m : game.guessedMonsters())
+		{
+			guessedNames.add(m.getName());
+		}
+		for (Monster m : all)
+		{
+			if (!guessedNames.contains(m.getName()))
+			{
+				browseModel.addElement(m);
+			}
+		}
 
 		cards.removeAll();
 		List<Monster> guessed = new ArrayList<>(game.guessedMonsters());

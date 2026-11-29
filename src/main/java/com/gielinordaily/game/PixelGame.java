@@ -9,7 +9,7 @@ public class PixelGame
 {
 	public static final int MAX_GUESSES = 5;
 	/** Pixel block size shown after 0, 1, 2, 3 and 4 misses. */
-	private static final int[] BLOCK_SIZES = {9, 6, 4, 3, 2};
+	private static final int[] BLOCK_SIZES = {6, 5, 4, 3, 2};
 
 	@Getter
 	private final PixelItem answer;

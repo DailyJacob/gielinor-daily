@@ -17,7 +17,9 @@ import lombok.Getter;
 
 /**
  * Picks today's puzzle. Everyone on the same UTC date gets the same puzzle, with no server needed.
- * Each pool is walked in a shuffled order, so nothing repeats until the whole pool has been used.
+ * Each pool is played in the order it's stored (tools/build_data.py shuffles items and monsters and
+ * only ever appends), so adding content never changes an earlier day, and nothing repeats until the
+ * whole pool has been used.
  */
 @Getter
 public class DailyPuzzle
@@ -36,9 +38,9 @@ public class DailyPuzzle
 	public DailyPuzzle(PuzzleData data, int day)
 	{
 		this.day = day;
-		this.pixelItem = data.getPixelItems().get(pick(day, data.getPixelItems().size(), 1));
-		this.board = data.getBoards().get(pick(day, data.getBoards().size(), 2));
-		this.monster = data.getMonsters().get(pick(day, data.getMonsters().size(), 3));
+		this.pixelItem = data.getPixelItems().get(pick(day, data.getPixelItems().size()));
+		this.board = data.getBoards().get(pick(day, data.getBoards().size()));
+		this.monster = data.getMonsters().get(pick(day, data.getMonsters().size()));
 
 		List<Integer> tiles = new ArrayList<>();
 		for (Board.Group g : board.getGroups())
@@ -64,21 +66,9 @@ public class DailyPuzzle
 		return Duration.between(now, next);
 	}
 
-	/**
-	 * Index into a pool of {@code size} entries for this day. java.util.Random is specified to give
-	 * the same sequence on every JVM, so all players see the same result.
-	 */
-	static int pick(int day, int size, int stream)
+	/** Index into a pool of {@code size} entries for this day: day 1 is entry 0, wrapping around at the end. */
+	static int pick(int day, int size)
 	{
-		int zeroBased = day - 1;
-		int cycle = Math.floorDiv(zeroBased, size);
-		int pos = Math.floorMod(zeroBased, size);
-		List<Integer> order = new ArrayList<>(size);
-		for (int i = 0; i < size; i++)
-		{
-			order.add(i);
-		}
-		Collections.shuffle(order, new Random(SALT + stream * 1_000_003L + cycle));
-		return order.get(pos);
+		return Math.floorMod(day - 1, size);
 	}
 }
