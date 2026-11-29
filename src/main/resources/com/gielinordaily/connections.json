@@ -2758,5 +2758,1017 @@
     ]
    }
   ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Vorkath drops",
+    "level": 0,
+    "items": [
+     {
+      "id": 21907,
+      "name": "Vorkath's head"
+     },
+     {
+      "id": 22006,
+      "name": "Skeletal visage"
+     },
+     {
+      "id": 21992,
+      "name": "Vorki"
+     },
+     {
+      "id": 22111,
+      "name": "Dragonbone necklace"
+     }
+    ]
+   },
+   {
+    "title": "Thermonuclear smoke devil drops",
+    "level": 1,
+    "items": [
+     {
+      "id": 12002,
+      "name": "Occult necklace"
+     },
+     {
+      "id": 11998,
+      "name": "Smoke battlestaff"
+     },
+     {
+      "id": 12648,
+      "name": "Pet Smoke Devil"
+     },
+     {
+      "id": 3140,
+      "name": "Dragon chainbody"
+     }
+    ]
+   },
+   {
+    "title": "Alchemical Hydra drops",
+    "level": 2,
+    "items": [
+     {
+      "id": 22966,
+      "name": "Hydra's claw"
+     },
+     {
+      "id": 22983,
+      "name": "Hydra leather"
+     },
+     {
+      "id": 22988,
+      "name": "Hydra tail"
+     },
+     {
+      "id": 22746,
+      "name": "Ikkle Hydra"
+     }
+    ]
+   },
+   {
+    "title": "Boss jars",
+    "level": 3,
+    "items": [
+     {
+      "id": 22106,
+      "name": "Jar of Decay"
+     },
+     {
+      "id": 25524,
+      "name": "Jar of Smoke"
+     },
+     {
+      "id": 23064,
+      "name": "Jar of Chemicals"
+     },
+     {
+      "id": 12007,
+      "name": "Jar of Dirt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Recipe for Disaster gloves",
+    "level": 0,
+    "items": [
+     {
+      "id": 7462,
+      "name": "Barrows gloves"
+     },
+     {
+      "id": 7461,
+      "name": "Dragon gloves"
+     },
+     {
+      "id": 7460,
+      "name": "Rune gloves"
+     },
+     {
+      "id": 7458,
+      "name": "Mithril gloves"
+     }
+    ]
+   },
+   {
+    "title": "Desert Treasure diamonds",
+    "level": 1,
+    "items": [
+     {
+      "id": 4671,
+      "name": "Ice diamond"
+     },
+     {
+      "id": 4672,
+      "name": "Smoke diamond"
+     },
+     {
+      "id": 4670,
+      "name": "Blood diamond"
+     },
+     {
+      "id": 4673,
+      "name": "Shadow diamond"
+     }
+    ]
+   },
+   {
+    "title": "Lunar equipment",
+    "level": 2,
+    "items": [
+     {
+      "id": 9096,
+      "name": "Lunar helm"
+     },
+     {
+      "id": 9097,
+      "name": "Lunar torso"
+     },
+     {
+      "id": 9098,
+      "name": "Lunar legs"
+     },
+     {
+      "id": 9084,
+      "name": "Lunar staff"
+     }
+    ]
+   },
+   {
+    "title": "Dragon weapons that need a quest",
+    "level": 3,
+    "items": [
+     {
+      "id": 4587,
+      "name": "Dragon scimitar"
+     },
+     {
+      "id": 3204,
+      "name": "Dragon halberd"
+     },
+     {
+      "id": 1377,
+      "name": "Dragon battleaxe"
+     },
+     {
+      "id": 1434,
+      "name": "Dragon mace"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Prospector kit",
+    "level": 0,
+    "items": [
+     {
+      "id": 12013,
+      "name": "Prospector helmet"
+     },
+     {
+      "id": 12014,
+      "name": "Prospector jacket"
+     },
+     {
+      "id": 12015,
+      "name": "Prospector legs"
+     },
+     {
+      "id": 12016,
+      "name": "Prospector boots"
+     }
+    ]
+   },
+   {
+    "title": "Pyromancer outfit",
+    "level": 1,
+    "items": [
+     {
+      "id": 20708,
+      "name": "Pyromancer hood"
+     },
+     {
+      "id": 20704,
+      "name": "Pyromancer garb"
+     },
+     {
+      "id": 20706,
+      "name": "Pyromancer robe"
+     },
+     {
+      "id": 20710,
+      "name": "Pyromancer boots"
+     }
+    ]
+   },
+   {
+    "title": "Rogue equipment",
+    "level": 2,
+    "items": [
+     {
+      "id": 5554,
+      "name": "Rogue mask"
+     },
+     {
+      "id": 5553,
+      "name": "Rogue top"
+     },
+     {
+      "id": 5555,
+      "name": "Rogue trousers"
+     },
+     {
+      "id": 5556,
+      "name": "Rogue gloves"
+     }
+    ]
+   },
+   {
+    "title": "Farmer's outfit",
+    "level": 3,
+    "items": [
+     {
+      "id": 13646,
+      "name": "Farmer's strawhat"
+     },
+     {
+      "id": 13642,
+      "name": "Farmer's jacket"
+     },
+     {
+      "id": 13640,
+      "name": "Farmer's boro trousers"
+     },
+     {
+      "id": 13644,
+      "name": "Farmer's boots"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Potato dishes",
+    "level": 0,
+    "items": [
+     {
+      "id": 6701,
+      "name": "Baked potato"
+     },
+     {
+      "id": 6703,
+      "name": "Potato with butter"
+     },
+     {
+      "id": 6705,
+      "name": "Potato with cheese"
+     },
+     {
+      "id": 7060,
+      "name": "Tuna potato"
+     }
+    ]
+   },
+   {
+    "title": "Cooked meats",
+    "level": 1,
+    "items": [
+     {
+      "id": 2142,
+      "name": "Cooked meat"
+     },
+     {
+      "id": 2140,
+      "name": "Cooked chicken"
+     },
+     {
+      "id": 3228,
+      "name": "Cooked rabbit"
+     },
+     {
+      "id": 9988,
+      "name": "Roast beast meat"
+     }
+    ]
+   },
+   {
+    "title": "Bowl dishes",
+    "level": 2,
+    "items": [
+     {
+      "id": 2003,
+      "name": "Stew"
+     },
+     {
+      "id": 2011,
+      "name": "Curry"
+     },
+     {
+      "id": 7479,
+      "name": "Spicy stew"
+     },
+     {
+      "id": 4239,
+      "name": "Nettle tea"
+     }
+    ]
+   },
+   {
+    "title": "Kebabs",
+    "level": 3,
+    "items": [
+     {
+      "id": 1971,
+      "name": "Kebab"
+     },
+     {
+      "id": 1885,
+      "name": "Ugthanki kebab"
+     },
+     {
+      "id": 4608,
+      "name": "Super kebab"
+     },
+     {
+      "id": 29900,
+      "name": "Varlamorian kebab"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Slayer finishing items",
+    "level": 0,
+    "items": [
+     {
+      "id": 4162,
+      "name": "Rock hammer"
+     },
+     {
+      "id": 4161,
+      "name": "Bag of salt"
+     },
+     {
+      "id": 6696,
+      "name": "Ice cooler"
+     },
+     {
+      "id": 7432,
+      "name": "Fungicide"
+     }
+    ]
+   },
+   {
+    "title": "Slayer monster uniques",
+    "level": 1,
+    "items": [
+     {
+      "id": 4151,
+      "name": "Abyssal whip"
+     },
+     {
+      "id": 11235,
+      "name": "Dark bow"
+     },
+     {
+      "id": 4153,
+      "name": "Granite maul"
+     },
+     {
+      "id": 20727,
+      "name": "Leaf-bladed battleaxe"
+     }
+    ]
+   },
+   {
+    "title": "Slayer helmet parts",
+    "level": 2,
+    "items": [
+     {
+      "id": 8921,
+      "name": "Black mask"
+     },
+     {
+      "id": 4166,
+      "name": "Earmuffs"
+     },
+     {
+      "id": 4164,
+      "name": "Facemask"
+     },
+     {
+      "id": 4168,
+      "name": "Nose peg"
+     }
+    ]
+   },
+   {
+    "title": "Keys",
+    "level": 3,
+    "items": [
+     {
+      "id": 23083,
+      "name": "Brimstone key"
+     },
+     {
+      "id": 23490,
+      "name": "Larran's key"
+     },
+     {
+      "id": 989,
+      "name": "Crystal key"
+     },
+     {
+      "id": 991,
+      "name": "Muddy key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Bones",
+    "level": 0,
+    "items": [
+     {
+      "id": 526,
+      "name": "Bones"
+     },
+     {
+      "id": 532,
+      "name": "Big bones"
+     },
+     {
+      "id": 534,
+      "name": "Babydragon bones"
+     },
+     {
+      "id": 22124,
+      "name": "Superior dragon bones"
+     }
+    ]
+   },
+   {
+    "title": "Ensouled heads",
+    "level": 1,
+    "items": [
+     {
+      "id": 13448,
+      "name": "Ensouled goblin head"
+     },
+     {
+      "id": 13511,
+      "name": "Ensouled dragon head"
+     },
+     {
+      "id": 13475,
+      "name": "Ensouled giant head"
+     },
+     {
+      "id": 13508,
+      "name": "Ensouled abyssal head"
+     }
+    ]
+   },
+   {
+    "title": "Prayer scrolls and books",
+    "level": 2,
+    "items": [
+     {
+      "id": 21034,
+      "name": "Dexterous prayer scroll"
+     },
+     {
+      "id": 21079,
+      "name": "Arcane prayer scroll"
+     },
+     {
+      "id": 21047,
+      "name": "Torn prayer scroll"
+     },
+     {
+      "id": 25818,
+      "name": "Book of the Dead"
+     }
+    ]
+   },
+   {
+    "title": "Demonic ashes",
+    "level": 3,
+    "items": [
+     {
+      "id": 25766,
+      "name": "Fiendish ashes"
+     },
+     {
+      "id": 25769,
+      "name": "Vile ashes"
+     },
+     {
+      "id": 25772,
+      "name": "Malicious ashes"
+     },
+     {
+      "id": 25775,
+      "name": "Abyssal ashes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Graceful outfit",
+    "level": 0,
+    "items": [
+     {
+      "id": 11850,
+      "name": "Graceful hood"
+     },
+     {
+      "id": 11854,
+      "name": "Graceful top"
+     },
+     {
+      "id": 11856,
+      "name": "Graceful legs"
+     },
+     {
+      "id": 11858,
+      "name": "Graceful gloves"
+     }
+    ]
+   },
+   {
+    "title": "Hallowed Sepulchre rewards",
+    "level": 1,
+    "items": [
+     {
+      "id": 24711,
+      "name": "Hallowed mark"
+     },
+     {
+      "id": 24721,
+      "name": "Hallowed grapple"
+     },
+     {
+      "id": 24723,
+      "name": "Hallowed focus"
+     },
+     {
+      "id": 24736,
+      "name": "Ring of endurance"
+     }
+    ]
+   },
+   {
+    "title": "Run energy restores",
+    "level": 2,
+    "items": [
+     {
+      "id": 12625,
+      "name": "Stamina potion(4)"
+     },
+     {
+      "id": 3016,
+      "name": "Super energy(4)"
+     },
+     {
+      "id": 3008,
+      "name": "Energy potion(4)"
+     },
+     {
+      "id": 10476,
+      "name": "Purple sweets"
+     }
+    ]
+   },
+   {
+    "title": "Weight-reducing gear",
+    "level": 3,
+    "items": [
+     {
+      "id": 88,
+      "name": "Boots of lightness"
+     },
+     {
+      "id": 10069,
+      "name": "Spotted cape"
+     },
+     {
+      "id": 10071,
+      "name": "Spottier cape"
+     },
+     {
+      "id": 11860,
+      "name": "Graceful boots"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Essence",
+    "level": 0,
+    "items": [
+     {
+      "id": 7936,
+      "name": "Pure essence"
+     },
+     {
+      "id": 1436,
+      "name": "Rune essence"
+     },
+     {
+      "id": 24704,
+      "name": "Daeyalt essence"
+     },
+     {
+      "id": 26879,
+      "name": "Guardian essence"
+     }
+    ]
+   },
+   {
+    "title": "Catalytic runes",
+    "level": 1,
+    "items": [
+     {
+      "id": 562,
+      "name": "Chaos rune"
+     },
+     {
+      "id": 560,
+      "name": "Death rune"
+     },
+     {
+      "id": 565,
+      "name": "Blood rune"
+     },
+     {
+      "id": 566,
+      "name": "Soul rune"
+     }
+    ]
+   },
+   {
+    "title": "Raiments of the Eye",
+    "level": 2,
+    "items": [
+     {
+      "id": 26850,
+      "name": "Hat of the Eye"
+     },
+     {
+      "id": 26852,
+      "name": "Robe top of the Eye"
+     },
+     {
+      "id": 26854,
+      "name": "Robe bottoms of the Eye"
+     },
+     {
+      "id": 26813,
+      "name": "Abyssal needle"
+     }
+    ]
+   },
+   {
+    "title": "Runecrafting aids",
+    "level": 3,
+    "items": [
+     {
+      "id": 5521,
+      "name": "Binding necklace"
+     },
+     {
+      "id": 26784,
+      "name": "Colossal pouch"
+     },
+     {
+      "id": 12791,
+      "name": "Rune pouch"
+     },
+     {
+      "id": 26822,
+      "name": "Abyssal lantern"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Unstrung bows",
+    "level": 0,
+    "items": [
+     {
+      "id": 70,
+      "name": "Magic longbow (u)"
+     },
+     {
+      "id": 66,
+      "name": "Yew longbow (u)"
+     },
+     {
+      "id": 64,
+      "name": "Maple shortbow (u)"
+     },
+     {
+      "id": 58,
+      "name": "Willow longbow (u)"
+     }
+    ]
+   },
+   {
+    "title": "Arrowtips",
+    "level": 1,
+    "items": [
+     {
+      "id": 44,
+      "name": "Rune arrowtips"
+     },
+     {
+      "id": 11237,
+      "name": "Dragon arrowtips"
+     },
+     {
+      "id": 21350,
+      "name": "Amethyst arrowtips"
+     },
+     {
+      "id": 43,
+      "name": "Adamant arrowtips"
+     }
+    ]
+   },
+   {
+    "title": "Fletching materials",
+    "level": 2,
+    "items": [
+     {
+      "id": 1777,
+      "name": "Bow string"
+     },
+     {
+      "id": 314,
+      "name": "Feather"
+     },
+     {
+      "id": 52,
+      "name": "Arrow shaft"
+     },
+     {
+      "id": 53,
+      "name": "Headless arrow"
+     }
+    ]
+   },
+   {
+    "title": "Bolt tips",
+    "level": 3,
+    "items": [
+     {
+      "id": 9191,
+      "name": "Ruby bolt tips"
+     },
+     {
+      "id": 9192,
+      "name": "Diamond bolt tips"
+     },
+     {
+      "id": 9194,
+      "name": "Onyx bolt tips"
+     },
+     {
+      "id": 9193,
+      "name": "Dragonstone bolt tips"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Dharok's equipment",
+    "level": 0,
+    "items": [
+     {
+      "id": 4716,
+      "name": "Dharok's helm"
+     },
+     {
+      "id": 4720,
+      "name": "Dharok's platebody"
+     },
+     {
+      "id": 4722,
+      "name": "Dharok's platelegs"
+     },
+     {
+      "id": 4718,
+      "name": "Dharok's greataxe"
+     }
+    ]
+   },
+   {
+    "title": "Ahrim's equipment",
+    "level": 1,
+    "items": [
+     {
+      "id": 4708,
+      "name": "Ahrim's hood"
+     },
+     {
+      "id": 4712,
+      "name": "Ahrim's robetop"
+     },
+     {
+      "id": 4714,
+      "name": "Ahrim's robeskirt"
+     },
+     {
+      "id": 4710,
+      "name": "Ahrim's staff"
+     }
+    ]
+   },
+   {
+    "title": "Barrows helms",
+    "level": 2,
+    "items": [
+     {
+      "id": 4724,
+      "name": "Guthan's helm"
+     },
+     {
+      "id": 4745,
+      "name": "Torag's helm"
+     },
+     {
+      "id": 4732,
+      "name": "Karil's coif"
+     },
+     {
+      "id": 4753,
+      "name": "Verac's helm"
+     }
+    ]
+   },
+   {
+    "title": "Barrows weapons",
+    "level": 3,
+    "items": [
+     {
+      "id": 4726,
+      "name": "Guthan's warspear"
+     },
+     {
+      "id": 4747,
+      "name": "Torag's hammers"
+     },
+     {
+      "id": 4734,
+      "name": "Karil's crossbow"
+     },
+     {
+      "id": 4755,
+      "name": "Verac's flail"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Gnome cocktails",
+    "level": 0,
+    "items": [
+     {
+      "id": 2084,
+      "name": "Fruit blast"
+     },
+     {
+      "id": 2048,
+      "name": "Pineapple punch"
+     },
+     {
+      "id": 2054,
+      "name": "Wizard blizzard"
+     },
+     {
+      "id": 2092,
+      "name": "Drunk dragon"
+     }
+    ]
+   },
+   {
+    "title": "Gnome battas",
+    "level": 1,
+    "items": [
+     {
+      "id": 2277,
+      "name": "Fruit batta"
+     },
+     {
+      "id": 2255,
+      "name": "Toad batta"
+     },
+     {
+      "id": 2253,
+      "name": "Worm batta"
+     },
+     {
+      "id": 2259,
+      "name": "Cheese+tom batta"
+     }
+    ]
+   },
+   {
+    "title": "Gnome crunchies",
+    "level": 2,
+    "items": [
+     {
+      "id": 2217,
+      "name": "Toad crunchies"
+     },
+     {
+      "id": 2213,
+      "name": "Spicy crunchies"
+     },
+     {
+      "id": 2205,
+      "name": "Worm crunchies"
+     },
+     {
+      "id": 2209,
+      "name": "Chocchip crunchies"
+     }
+    ]
+   },
+   {
+    "title": "Gnome cooking ingredients",
+    "level": 3,
+    "items": [
+     {
+      "id": 2169,
+      "name": "Gnome spice"
+     },
+     {
+      "id": 2128,
+      "name": "Equa leaves"
+     },
+     {
+      "id": 2171,
+      "name": "Gianne dough"
+     },
+     {
+      "id": 2166,
+      "name": "Gnomebowl mould"
+     }
+    ]
+   }
+  ]
  }
 ]

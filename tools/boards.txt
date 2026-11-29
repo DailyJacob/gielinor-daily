@@ -161,3 +161,58 @@ Skill capes: Attack cape, Strength cape, Defence cape, Magic cape
 Achievement capes: Max cape, Quest point cape, Achievement diary cape, Music cape
 Elite diary rewards: Ardougne cloak 4, Varrock armour 4, Falador shield 4, Karamja gloves 4
 Combat capes: Fire cape, Infernal cape, Mythical cape, Ava's assembler
+
+Vorkath drops: Vorkath's head, Skeletal visage, Vorki, Dragonbone necklace
+Thermonuclear smoke devil drops: Occult necklace, Smoke battlestaff, Pet smoke devil, Dragon chainbody
+Alchemical Hydra drops: Hydra's claw, Hydra leather, Hydra tail, Ikkle hydra
+Boss jars: Jar of decay, Jar of smoke, Jar of chemicals, Jar of dirt
+
+Recipe for Disaster gloves: Barrows gloves, Dragon gloves, Rune gloves, Mithril gloves
+Desert Treasure diamonds: Ice diamond, Smoke diamond, Blood diamond, Shadow diamond
+Lunar equipment: Lunar helm, Lunar torso, Lunar legs, Lunar staff
+Dragon weapons that need a quest: Dragon scimitar, Dragon halberd, Dragon battleaxe, Dragon mace
+
+Prospector kit: Prospector helmet, Prospector jacket, Prospector legs, Prospector boots
+Pyromancer outfit: Pyromancer hood, Pyromancer garb, Pyromancer robe, Pyromancer boots
+Rogue equipment: Rogue mask, Rogue top, Rogue trousers, Rogue gloves
+Farmer's outfit: Farmer's strawhat, Farmer's jacket, Farmer's boro trousers, Farmer's boots
+
+Potato dishes: Baked potato, Potato with butter, Potato with cheese, Tuna potato
+Cooked meats: Cooked meat, Cooked chicken, Cooked rabbit, Roast beast meat
+Bowl dishes: Stew, Curry, Spicy stew, Nettle tea
+Kebabs: Kebab, Ugthanki kebab, Super kebab, Varlamorian kebab
+
+Slayer finishing items: Rock hammer, Bag of salt, Ice cooler, Fungicide
+Slayer monster uniques: Abyssal whip, Dark bow, Granite maul, Leaf-bladed battleaxe
+Slayer helmet parts: Black mask, Earmuffs, Facemask, Nose peg
+Keys: Brimstone key, Larran's key, Crystal key, Muddy key
+
+Bones: Bones, Big bones, Babydragon bones, Superior dragon bones
+Ensouled heads: Ensouled goblin head, Ensouled dragon head, Ensouled giant head, Ensouled abyssal head
+Prayer scrolls and books: Dexterous prayer scroll, Arcane prayer scroll, Torn prayer scroll, Book of the dead
+Demonic ashes: Fiendish ashes, Vile ashes, Malicious ashes, Abyssal ashes
+
+Graceful outfit: Graceful hood, Graceful top, Graceful legs, Graceful gloves
+Hallowed Sepulchre rewards: Hallowed mark, Hallowed grapple, Hallowed focus, Ring of endurance
+Run energy restores: Stamina potion(4), Super energy(4), Energy potion(4), Purple sweets
+Weight-reducing gear: Boots of lightness, Spotted cape, Spottier cape, Graceful boots
+
+Essence: Pure essence, Rune essence, Daeyalt essence, Guardian essence
+Catalytic runes: Chaos rune, Death rune, Blood rune, Soul rune
+Raiments of the Eye: Hat of the eye, Robe top of the eye, Robe bottoms of the eye, Abyssal needle
+Runecrafting aids: Binding necklace, Colossal pouch, Rune pouch, Abyssal lantern
+
+Unstrung bows: Magic longbow (u), Yew longbow (u), Maple shortbow (u), Willow longbow (u)
+Arrowtips: Rune arrowtips, Dragon arrowtips, Amethyst arrowtips, Adamant arrowtips
+Fletching materials: Bow string, Feather, Arrow shaft, Headless arrow
+Bolt tips: Ruby bolt tips, Diamond bolt tips, Onyx bolt tips, Dragonstone bolt tips
+
+Dharok's equipment: Dharok's helm, Dharok's platebody, Dharok's platelegs, Dharok's greataxe
+Ahrim's equipment: Ahrim's hood, Ahrim's robetop, Ahrim's robeskirt, Ahrim's staff
+Barrows helms: Guthan's helm, Torag's helm, Karil's coif, Verac's helm
+Barrows weapons: Guthan's warspear, Torag's hammers, Karil's crossbow, Verac's flail
+
+Gnome cocktails: Fruit blast, Pineapple punch, Wizard blizzard, Drunk dragon
+Gnome battas: Fruit batta, Toad batta, Worm batta, Cheese+tom batta
+Gnome crunchies: Toad crunchies, Spicy crunchies, Worm crunchies, Chocchip crunchies
+Gnome cooking ingredients: Gnome spice, Equa leaves, Gianne dough, Gnomebowl mould
