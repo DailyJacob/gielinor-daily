@@ -1,0 +1,1750 @@
+[
+ {
+  "groups": [
+   {
+    "title": "Slayer equipment",
+    "level": 0,
+    "items": [
+     {
+      "id": 4166,
+      "name": "Earmuffs"
+     },
+     {
+      "id": 4168,
+      "name": "Nose peg"
+     },
+     {
+      "id": 4164,
+      "name": "Facemask"
+     },
+     {
+      "id": 4551,
+      "name": "Spiny helmet"
+     }
+    ]
+   },
+   {
+    "title": "Dagannoth Kings rings",
+    "level": 1,
+    "items": [
+     {
+      "id": 6737,
+      "name": "Berserker ring"
+     },
+     {
+      "id": 6733,
+      "name": "Archers ring"
+     },
+     {
+      "id": 6731,
+      "name": "Seers ring"
+     },
+     {
+      "id": 6735,
+      "name": "Warrior ring"
+     }
+    ]
+   },
+   {
+    "title": "Fishing tools",
+    "level": 2,
+    "items": [
+     {
+      "id": 301,
+      "name": "Lobster pot"
+     },
+     {
+      "id": 311,
+      "name": "Harpoon"
+     },
+     {
+      "id": 303,
+      "name": "Small fishing net"
+     },
+     {
+      "id": 309,
+      "name": "Fly fishing rod"
+     }
+    ]
+   },
+   {
+    "title": "Hides a body part",
+    "level": 3,
+    "items": [
+     {
+      "id": 4151,
+      "name": "Abyssal whip"
+     },
+     {
+      "id": 10033,
+      "name": "Chinchompa"
+     },
+     {
+      "id": 11802,
+      "name": "Armadyl godsword"
+     },
+     {
+      "id": 1052,
+      "name": "Cape of Legends"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Logs",
+    "level": 0,
+    "items": [
+     {
+      "id": 1521,
+      "name": "Oak logs"
+     },
+     {
+      "id": 1519,
+      "name": "Willow logs"
+     },
+     {
+      "id": 1515,
+      "name": "Yew logs"
+     },
+     {
+      "id": 1513,
+      "name": "Magic logs"
+     }
+    ]
+   },
+   {
+    "title": "Spirit shields",
+    "level": 1,
+    "items": [
+     {
+      "id": 12825,
+      "name": "Arcane spirit shield"
+     },
+     {
+      "id": 12821,
+      "name": "Spectral spirit shield"
+     },
+     {
+      "id": 12817,
+      "name": "Elysian spirit shield"
+     },
+     {
+      "id": 12831,
+      "name": "Blessed spirit shield"
+     }
+    ]
+   },
+   {
+    "title": "Bows",
+    "level": 2,
+    "items": [
+     {
+      "id": 861,
+      "name": "Magic shortbow"
+     },
+     {
+      "id": 855,
+      "name": "Yew longbow"
+     },
+     {
+      "id": 11235,
+      "name": "Dark bow"
+     },
+     {
+      "id": 843,
+      "name": "Oak shortbow"
+     }
+    ]
+   },
+   {
+    "title": "Chambers of Xeric uniques",
+    "level": 3,
+    "items": [
+     {
+      "id": 20997,
+      "name": "Twisted bow"
+     },
+     {
+      "id": 21043,
+      "name": "Kodai insignia"
+     },
+     {
+      "id": 21003,
+      "name": "Elder maul"
+     },
+     {
+      "id": 21034,
+      "name": "Dexterous prayer scroll"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Runes",
+    "level": 0,
+    "items": [
+     {
+      "id": 561,
+      "name": "Nature rune"
+     },
+     {
+      "id": 563,
+      "name": "Law rune"
+     },
+     {
+      "id": 560,
+      "name": "Death rune"
+     },
+     {
+      "id": 565,
+      "name": "Blood rune"
+     }
+    ]
+   },
+   {
+    "title": "Cut gems",
+    "level": 1,
+    "items": [
+     {
+      "id": 1607,
+      "name": "Sapphire"
+     },
+     {
+      "id": 1605,
+      "name": "Emerald"
+     },
+     {
+      "id": 1603,
+      "name": "Ruby"
+     },
+     {
+      "id": 1601,
+      "name": "Diamond"
+     }
+    ]
+   },
+   {
+    "title": "Teleport jewellery",
+    "level": 2,
+    "items": [
+     {
+      "id": 2552,
+      "name": "Ring of dueling(8)"
+     },
+     {
+      "id": 3853,
+      "name": "Games necklace(8)"
+     },
+     {
+      "id": 11978,
+      "name": "Amulet of glory(6)"
+     },
+     {
+      "id": 11968,
+      "name": "Skills necklace(6)"
+     }
+    ]
+   },
+   {
+    "title": "Enchanted bolts",
+    "level": 3,
+    "items": [
+     {
+      "id": 9242,
+      "name": "Ruby bolts (e)"
+     },
+     {
+      "id": 9243,
+      "name": "Diamond bolts (e)"
+     },
+     {
+      "id": 9244,
+      "name": "Dragonstone bolts (e)"
+     },
+     {
+      "id": 9245,
+      "name": "Onyx bolts (e)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Potions",
+    "level": 0,
+    "items": [
+     {
+      "id": 2434,
+      "name": "Prayer potion(4)"
+     },
+     {
+      "id": 3024,
+      "name": "Super restore(4)"
+     },
+     {
+      "id": 6685,
+      "name": "Saradomin brew(4)"
+     },
+     {
+      "id": 12625,
+      "name": "Stamina potion(4)"
+     }
+    ]
+   },
+   {
+    "title": "Herblore secondaries",
+    "level": 1,
+    "items": [
+     {
+      "id": 231,
+      "name": "Snape grass"
+     },
+     {
+      "id": 221,
+      "name": "Eye of newt"
+     },
+     {
+      "id": 225,
+      "name": "Limpwurt root"
+     },
+     {
+      "id": 223,
+      "name": "Red spiders' eggs"
+     }
+    ]
+   },
+   {
+    "title": "Bones",
+    "level": 2,
+    "items": [
+     {
+      "id": 536,
+      "name": "Dragon bones"
+     },
+     {
+      "id": 532,
+      "name": "Big bones"
+     },
+     {
+      "id": 6812,
+      "name": "Wyvern bones"
+     },
+     {
+      "id": 6729,
+      "name": "Dagannoth bones"
+     }
+    ]
+   },
+   {
+    "title": "Zulrah drops",
+    "level": 3,
+    "items": [
+     {
+      "id": 12934,
+      "name": "Zulrah's scales"
+     },
+     {
+      "id": 12922,
+      "name": "Tanzanite fang"
+     },
+     {
+      "id": 12932,
+      "name": "Magic fang"
+     },
+     {
+      "id": 12927,
+      "name": "Serpentine visage"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Dragon weapons",
+    "level": 0,
+    "items": [
+     {
+      "id": 4587,
+      "name": "Dragon scimitar"
+     },
+     {
+      "id": 1215,
+      "name": "Dragon dagger"
+     },
+     {
+      "id": 1305,
+      "name": "Dragon longsword"
+     },
+     {
+      "id": 1377,
+      "name": "Dragon battleaxe"
+     }
+    ]
+   },
+   {
+    "title": "Boots",
+    "level": 1,
+    "items": [
+     {
+      "id": 11840,
+      "name": "Dragon boots"
+     },
+     {
+      "id": 13239,
+      "name": "Primordial boots"
+     },
+     {
+      "id": 13237,
+      "name": "Pegasian boots"
+     },
+     {
+      "id": 13235,
+      "name": "Eternal boots"
+     }
+    ]
+   },
+   {
+    "title": "Cerberus uniques",
+    "level": 2,
+    "items": [
+     {
+      "id": 13231,
+      "name": "Primordial crystal"
+     },
+     {
+      "id": 13229,
+      "name": "Pegasian crystal"
+     },
+     {
+      "id": 13227,
+      "name": "Eternal crystal"
+     },
+     {
+      "id": 13233,
+      "name": "Smouldering stone"
+     }
+    ]
+   },
+   {
+    "title": "Specs that lower Defence",
+    "level": 3,
+    "items": [
+     {
+      "id": 13576,
+      "name": "Dragon warhammer"
+     },
+     {
+      "id": 11804,
+      "name": "Bandos godsword"
+     },
+     {
+      "id": 19675,
+      "name": "Arclight"
+     },
+     {
+      "id": 21003,
+      "name": "Elder maul"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Cooked fish",
+    "level": 0,
+    "items": [
+     {
+      "id": 385,
+      "name": "Shark"
+     },
+     {
+      "id": 379,
+      "name": "Lobster"
+     },
+     {
+      "id": 373,
+      "name": "Swordfish"
+     },
+     {
+      "id": 7946,
+      "name": "Monkfish"
+     }
+    ]
+   },
+   {
+    "title": "Pizzas",
+    "level": 1,
+    "items": [
+     {
+      "id": 2289,
+      "name": "Plain pizza"
+     },
+     {
+      "id": 2293,
+      "name": "Meat pizza"
+     },
+     {
+      "id": 2297,
+      "name": "Anchovy pizza"
+     },
+     {
+      "id": 2301,
+      "name": "Pineapple pizza"
+     }
+    ]
+   },
+   {
+    "title": "Cooking ingredients",
+    "level": 2,
+    "items": [
+     {
+      "id": 1933,
+      "name": "Pot of flour"
+     },
+     {
+      "id": 1927,
+      "name": "Bucket of milk"
+     },
+     {
+      "id": 1944,
+      "name": "Egg"
+     },
+     {
+      "id": 1982,
+      "name": "Tomato"
+     }
+    ]
+   },
+   {
+    "title": "Pub drinks",
+    "level": 3,
+    "items": [
+     {
+      "id": 1905,
+      "name": "Asgarnian ale"
+     },
+     {
+      "id": 1913,
+      "name": "Dwarven stout"
+     },
+     {
+      "id": 1907,
+      "name": "Wizard's mind bomb"
+     },
+     {
+      "id": 431,
+      "name": "Karamjan rum"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Ores",
+    "level": 0,
+    "items": [
+     {
+      "id": 440,
+      "name": "Iron ore"
+     },
+     {
+      "id": 453,
+      "name": "Coal"
+     },
+     {
+      "id": 447,
+      "name": "Mithril ore"
+     },
+     {
+      "id": 451,
+      "name": "Runite ore"
+     }
+    ]
+   },
+   {
+    "title": "Bars",
+    "level": 1,
+    "items": [
+     {
+      "id": 2353,
+      "name": "Steel bar"
+     },
+     {
+      "id": 2357,
+      "name": "Gold bar"
+     },
+     {
+      "id": 2361,
+      "name": "Adamantite bar"
+     },
+     {
+      "id": 2349,
+      "name": "Bronze bar"
+     }
+    ]
+   },
+   {
+    "title": "Blast Furnace gear",
+    "level": 2,
+    "items": [
+     {
+      "id": 1580,
+      "name": "Ice gloves"
+     },
+     {
+      "id": 12019,
+      "name": "Coal bag"
+     },
+     {
+      "id": 776,
+      "name": "Goldsmith gauntlets"
+     },
+     {
+      "id": 12625,
+      "name": "Stamina potion(4)"
+     }
+    ]
+   },
+   {
+    "title": "Pickaxes",
+    "level": 3,
+    "items": [
+     {
+      "id": 1265,
+      "name": "Bronze pickaxe"
+     },
+     {
+      "id": 1275,
+      "name": "Rune pickaxe"
+     },
+     {
+      "id": 11920,
+      "name": "Dragon pickaxe"
+     },
+     {
+      "id": 20014,
+      "name": "3rd Age pickaxe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Partyhats",
+    "level": 0,
+    "items": [
+     {
+      "id": 1042,
+      "name": "Blue partyhat"
+     },
+     {
+      "id": 1044,
+      "name": "Green partyhat"
+     },
+     {
+      "id": 1048,
+      "name": "White partyhat"
+     },
+     {
+      "id": 1046,
+      "name": "Purple partyhat"
+     }
+    ]
+   },
+   {
+    "title": "Holiday items",
+    "level": 1,
+    "items": [
+     {
+      "id": 1050,
+      "name": "Santa hat"
+     },
+     {
+      "id": 962,
+      "name": "Christmas cracker"
+     },
+     {
+      "id": 1959,
+      "name": "Pumpkin"
+     },
+     {
+      "id": 1961,
+      "name": "Easter egg"
+     }
+    ]
+   },
+   {
+    "title": "Clue scroll rewards",
+    "level": 2,
+    "items": [
+     {
+      "id": 2577,
+      "name": "Ranger boots"
+     },
+     {
+      "id": 2581,
+      "name": "Robin Hood hat"
+     },
+     {
+      "id": 12598,
+      "name": "Holy sandals"
+     },
+     {
+      "id": 2579,
+      "name": "Wizard boots"
+     }
+    ]
+   },
+   {
+    "title": "Red things",
+    "level": 3,
+    "items": [
+     {
+      "id": 1057,
+      "name": "Red halloween mask"
+     },
+     {
+      "id": 1613,
+      "name": "Red topaz"
+     },
+     {
+      "id": 1951,
+      "name": "Redberries"
+     },
+     {
+      "id": 223,
+      "name": "Red spiders' eggs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Barrows weapons",
+    "level": 0,
+    "items": [
+     {
+      "id": 4710,
+      "name": "Ahrim's staff"
+     },
+     {
+      "id": 4718,
+      "name": "Dharok's greataxe"
+     },
+     {
+      "id": 4726,
+      "name": "Guthan's warspear"
+     },
+     {
+      "id": 4755,
+      "name": "Verac's flail"
+     }
+    ]
+   },
+   {
+    "title": "Theatre of Blood uniques",
+    "level": 1,
+    "items": [
+     {
+      "id": 22324,
+      "name": "Ghrazi rapier"
+     },
+     {
+      "id": 22477,
+      "name": "Avernic defender hilt"
+     },
+     {
+      "id": 22326,
+      "name": "Justiciar faceguard"
+     },
+     {
+      "id": 22481,
+      "name": "Sanguinesti staff (uncharged)"
+     }
+    ]
+   },
+   {
+    "title": "Tombs of Amascut uniques",
+    "level": 2,
+    "items": [
+     {
+      "id": 26219,
+      "name": "Osmumten's fang"
+     },
+     {
+      "id": 25975,
+      "name": "Lightbearer"
+     },
+     {
+      "id": 27226,
+      "name": "Masori mask"
+     },
+     {
+      "id": 25985,
+      "name": "Elidinis' ward"
+     }
+    ]
+   },
+   {
+    "title": "Defenders",
+    "level": 3,
+    "items": [
+     {
+      "id": 8844,
+      "name": "Bronze defender"
+     },
+     {
+      "id": 8849,
+      "name": "Adamant defender"
+     },
+     {
+      "id": 8850,
+      "name": "Rune defender"
+     },
+     {
+      "id": 12954,
+      "name": "Dragon defender"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Capes",
+    "level": 0,
+    "items": [
+     {
+      "id": 6570,
+      "name": "Fire cape"
+     },
+     {
+      "id": 21295,
+      "name": "Infernal cape"
+     },
+     {
+      "id": 10499,
+      "name": "Ava's accumulator"
+     },
+     {
+      "id": 22114,
+      "name": "Mythical cape"
+     }
+    ]
+   },
+   {
+    "title": "Obsidian weapons",
+    "level": 1,
+    "items": [
+     {
+      "id": 6522,
+      "name": "Toktz-xil-ul"
+     },
+     {
+      "id": 6528,
+      "name": "Tzhaar-ket-om"
+     },
+     {
+      "id": 6523,
+      "name": "Toktz-xil-ak"
+     },
+     {
+      "id": 6526,
+      "name": "Toktz-mej-tal"
+     }
+    ]
+   },
+   {
+    "title": "Amulets",
+    "level": 2,
+    "items": [
+     {
+      "id": 6585,
+      "name": "Amulet of fury"
+     },
+     {
+      "id": 12002,
+      "name": "Occult necklace"
+     },
+     {
+      "id": 4081,
+      "name": "Salve amulet"
+     },
+     {
+      "id": 1704,
+      "name": "Amulet of glory"
+     }
+    ]
+   },
+   {
+    "title": "Made with zenyte",
+    "level": 3,
+    "items": [
+     {
+      "id": 19553,
+      "name": "Amulet of torture"
+     },
+     {
+      "id": 19547,
+      "name": "Necklace of anguish"
+     },
+     {
+      "id": 19544,
+      "name": "Tormented bracelet"
+     },
+     {
+      "id": 19550,
+      "name": "Ring of suffering"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Seeds",
+    "level": 0,
+    "items": [
+     {
+      "id": 5295,
+      "name": "Ranarr seed"
+     },
+     {
+      "id": 5300,
+      "name": "Snapdragon seed"
+     },
+     {
+      "id": 5316,
+      "name": "Magic seed"
+     },
+     {
+      "id": 5321,
+      "name": "Watermelon seed"
+     }
+    ]
+   },
+   {
+    "title": "Farming tools",
+    "level": 1,
+    "items": [
+     {
+      "id": 5341,
+      "name": "Rake"
+     },
+     {
+      "id": 5343,
+      "name": "Seed dibber"
+     },
+     {
+      "id": 5329,
+      "name": "Secateurs"
+     },
+     {
+      "id": 952,
+      "name": "Spade"
+     }
+    ]
+   },
+   {
+    "title": "Fruit",
+    "level": 2,
+    "items": [
+     {
+      "id": 1963,
+      "name": "Banana"
+     },
+     {
+      "id": 2114,
+      "name": "Pineapple"
+     },
+     {
+      "id": 5504,
+      "name": "Strawberry"
+     },
+     {
+      "id": 5982,
+      "name": "Watermelon"
+     }
+    ]
+   },
+   {
+    "title": "Hides an animal",
+    "level": 3,
+    "items": [
+     {
+      "id": 1391,
+      "name": "Battlestaff"
+     },
+     {
+      "id": 772,
+      "name": "Dramen staff"
+     },
+     {
+      "id": 1923,
+      "name": "Bowl"
+     },
+     {
+      "id": 2353,
+      "name": "Steel bar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Axes",
+    "level": 0,
+    "items": [
+     {
+      "id": 1351,
+      "name": "Bronze axe"
+     },
+     {
+      "id": 1353,
+      "name": "Steel axe"
+     },
+     {
+      "id": 1355,
+      "name": "Mithril axe"
+     },
+     {
+      "id": 1359,
+      "name": "Rune axe"
+     }
+    ]
+   },
+   {
+    "title": "Angler outfit",
+    "level": 1,
+    "items": [
+     {
+      "id": 13258,
+      "name": "Angler hat"
+     },
+     {
+      "id": 13259,
+      "name": "Angler top"
+     },
+     {
+      "id": 13260,
+      "name": "Angler waders"
+     },
+     {
+      "id": 13261,
+      "name": "Angler boots"
+     }
+    ]
+   },
+   {
+    "title": "Lumberjack outfit",
+    "level": 2,
+    "items": [
+     {
+      "id": 10941,
+      "name": "Lumberjack hat"
+     },
+     {
+      "id": 10939,
+      "name": "Lumberjack top"
+     },
+     {
+      "id": 10940,
+      "name": "Lumberjack legs"
+     },
+     {
+      "id": 10933,
+      "name": "Lumberjack boots"
+     }
+    ]
+   },
+   {
+    "title": "Wintertodt rewards",
+    "level": 3,
+    "items": [
+     {
+      "id": 20720,
+      "name": "Bruma torch"
+     },
+     {
+      "id": 20714,
+      "name": "Tome of Fire"
+     },
+     {
+      "id": 20712,
+      "name": "Warm gloves"
+     },
+     {
+      "id": 6739,
+      "name": "Dragon axe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Arrows",
+    "level": 0,
+    "items": [
+     {
+      "id": 882,
+      "name": "Bronze arrow"
+     },
+     {
+      "id": 892,
+      "name": "Rune arrow"
+     },
+     {
+      "id": 11212,
+      "name": "Dragon arrow"
+     },
+     {
+      "id": 21326,
+      "name": "Amethyst arrow"
+     }
+    ]
+   },
+   {
+    "title": "Crossbows",
+    "level": 1,
+    "items": [
+     {
+      "id": 9183,
+      "name": "Adamant crossbow"
+     },
+     {
+      "id": 9185,
+      "name": "Rune crossbow"
+     },
+     {
+      "id": 21012,
+      "name": "Dragon hunter crossbow"
+     },
+     {
+      "id": 26374,
+      "name": "Zaryte crossbow"
+     }
+    ]
+   },
+   {
+    "title": "Thrown weapons",
+    "level": 2,
+    "items": [
+     {
+      "id": 11230,
+      "name": "Dragon dart"
+     },
+     {
+      "id": 868,
+      "name": "Rune knife"
+     },
+     {
+      "id": 11959,
+      "name": "Black chinchompa"
+     },
+     {
+      "id": 20849,
+      "name": "Dragon thrownaxe"
+     }
+    ]
+   },
+   {
+    "title": "Commander Zilyana drops",
+    "level": 3,
+    "items": [
+     {
+      "id": 11785,
+      "name": "Armadyl crossbow"
+     },
+     {
+      "id": 11838,
+      "name": "Saradomin sword"
+     },
+     {
+      "id": 13256,
+      "name": "Saradomin's light"
+     },
+     {
+      "id": 11814,
+      "name": "Saradomin hilt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Tutorial Island starter items",
+    "level": 0,
+    "items": [
+     {
+      "id": 590,
+      "name": "Tinderbox"
+     },
+     {
+      "id": 303,
+      "name": "Small fishing net"
+     },
+     {
+      "id": 1351,
+      "name": "Bronze axe"
+     },
+     {
+      "id": 1265,
+      "name": "Bronze pickaxe"
+     }
+    ]
+   },
+   {
+    "title": "Crafting tools",
+    "level": 1,
+    "items": [
+     {
+      "id": 1733,
+      "name": "Needle"
+     },
+     {
+      "id": 1755,
+      "name": "Chisel"
+     },
+     {
+      "id": 1785,
+      "name": "Glassblowing pipe"
+     },
+     {
+      "id": 1592,
+      "name": "Ring mould"
+     }
+    ]
+   },
+   {
+    "title": "Quest items",
+    "level": 2,
+    "items": [
+     {
+      "id": 2402,
+      "name": "Silverlight"
+     },
+     {
+      "id": 35,
+      "name": "Excalibur"
+     },
+     {
+      "id": 552,
+      "name": "Ghostspeak amulet"
+     },
+     {
+      "id": 455,
+      "name": "Barcrawl card"
+     }
+    ]
+   },
+   {
+    "title": "Cake ingredients",
+    "level": 3,
+    "items": [
+     {
+      "id": 1933,
+      "name": "Pot of flour"
+     },
+     {
+      "id": 1944,
+      "name": "Egg"
+     },
+     {
+      "id": 1927,
+      "name": "Bucket of milk"
+     },
+     {
+      "id": 1887,
+      "name": "Cake tin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Elemental staves",
+    "level": 0,
+    "items": [
+     {
+      "id": 1381,
+      "name": "Staff of air"
+     },
+     {
+      "id": 1387,
+      "name": "Staff of fire"
+     },
+     {
+      "id": 1383,
+      "name": "Staff of water"
+     },
+     {
+      "id": 1385,
+      "name": "Staff of earth"
+     }
+    ]
+   },
+   {
+    "title": "Mystic robes",
+    "level": 1,
+    "items": [
+     {
+      "id": 4089,
+      "name": "Mystic hat"
+     },
+     {
+      "id": 4091,
+      "name": "Mystic robe top"
+     },
+     {
+      "id": 4093,
+      "name": "Mystic robe bottom"
+     },
+     {
+      "id": 4097,
+      "name": "Mystic boots"
+     }
+    ]
+   },
+   {
+    "title": "Olm's magic drops",
+    "level": 2,
+    "items": [
+     {
+      "id": 21018,
+      "name": "Ancestral hat"
+     },
+     {
+      "id": 21021,
+      "name": "Ancestral robe top"
+     },
+     {
+      "id": 21024,
+      "name": "Ancestral robe bottom"
+     },
+     {
+      "id": 21006,
+      "name": "Kodai wand"
+     }
+    ]
+   },
+   {
+    "title": "Tiaras",
+    "level": 3,
+    "items": [
+     {
+      "id": 5527,
+      "name": "Air tiara"
+     },
+     {
+      "id": 5537,
+      "name": "Fire tiara"
+     },
+     {
+      "id": 5531,
+      "name": "Water tiara"
+     },
+     {
+      "id": 5535,
+      "name": "Earth tiara"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Baked goods",
+    "level": 0,
+    "items": [
+     {
+      "id": 1891,
+      "name": "Cake"
+     },
+     {
+      "id": 1897,
+      "name": "Chocolate cake"
+     },
+     {
+      "id": 2325,
+      "name": "Redberry pie"
+     },
+     {
+      "id": 2323,
+      "name": "Apple pie"
+     }
+    ]
+   },
+   {
+    "title": "High level fish",
+    "level": 1,
+    "items": [
+     {
+      "id": 13441,
+      "name": "Anglerfish"
+     },
+     {
+      "id": 11936,
+      "name": "Dark crab"
+     },
+     {
+      "id": 391,
+      "name": "Manta ray"
+     },
+     {
+      "id": 397,
+      "name": "Sea turtle"
+     }
+    ]
+   },
+   {
+    "title": "Gnome food",
+    "level": 2,
+    "items": [
+     {
+      "id": 2217,
+      "name": "Toad crunchies"
+     },
+     {
+      "id": 2209,
+      "name": "Chocchip crunchies"
+     },
+     {
+      "id": 2191,
+      "name": "Worm hole"
+     },
+     {
+      "id": 2195,
+      "name": "Veg ball"
+     }
+    ]
+   },
+   {
+    "title": "Summer pie ingredients",
+    "level": 3,
+    "items": [
+     {
+      "id": 5504,
+      "name": "Strawberry"
+     },
+     {
+      "id": 5982,
+      "name": "Watermelon"
+     },
+     {
+      "id": 1955,
+      "name": "Cooking apple"
+     },
+     {
+      "id": 2315,
+      "name": "Pie shell"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Defenders",
+    "level": 0,
+    "items": [
+     {
+      "id": 8844,
+      "name": "Bronze defender"
+     },
+     {
+      "id": 8845,
+      "name": "Iron defender"
+     },
+     {
+      "id": 8850,
+      "name": "Rune defender"
+     },
+     {
+      "id": 12954,
+      "name": "Dragon defender"
+     }
+    ]
+   },
+   {
+    "title": "Shields and wards",
+    "level": 1,
+    "items": [
+     {
+      "id": 11284,
+      "name": "Dragonfire shield"
+     },
+     {
+      "id": 11924,
+      "name": "Malediction ward"
+     },
+     {
+      "id": 11926,
+      "name": "Odium ward"
+     },
+     {
+      "id": 23991,
+      "name": "Crystal shield"
+     }
+    ]
+   },
+   {
+    "title": "Rune armour",
+    "level": 2,
+    "items": [
+     {
+      "id": 1163,
+      "name": "Rune full helm"
+     },
+     {
+      "id": 1127,
+      "name": "Rune platebody"
+     },
+     {
+      "id": 1079,
+      "name": "Rune platelegs"
+     },
+     {
+      "id": 1201,
+      "name": "Rune kiteshield"
+     }
+    ]
+   },
+   {
+    "title": "Gilded armour",
+    "level": 3,
+    "items": [
+     {
+      "id": 3486,
+      "name": "Gilded full helm"
+     },
+     {
+      "id": 3481,
+      "name": "Gilded platebody"
+     },
+     {
+      "id": 3483,
+      "name": "Gilded platelegs"
+     },
+     {
+      "id": 3488,
+      "name": "Gilded kiteshield"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "Skilling pets",
+    "level": 0,
+    "items": [
+     {
+      "id": 13320,
+      "name": "Heron"
+     },
+     {
+      "id": 13322,
+      "name": "Beaver"
+     },
+     {
+      "id": 20663,
+      "name": "Rocky"
+     },
+     {
+      "id": 20659,
+      "name": "Giant Squirrel"
+     }
+    ]
+   },
+   {
+    "title": "Wilderness boss pets",
+    "level": 1,
+    "items": [
+     {
+      "id": 13178,
+      "name": "Callisto cub"
+     },
+     {
+      "id": 13177,
+      "name": "Venenatis spiderling"
+     },
+     {
+      "id": 13179,
+      "name": "Vet'ion Jr."
+     },
+     {
+      "id": 13181,
+      "name": "Scorpia's offspring"
+     }
+    ]
+   },
+   {
+    "title": "God Wars pets",
+    "level": 2,
+    "items": [
+     {
+      "id": 12650,
+      "name": "Pet General Graardor"
+     },
+     {
+      "id": 12652,
+      "name": "Pet K'ril Tsutsaroth"
+     },
+     {
+      "id": 12649,
+      "name": "Pet Kree'arra"
+     },
+     {
+      "id": 12651,
+      "name": "Pet Zilyana"
+     }
+    ]
+   },
+   {
+    "title": "Skilling boss pets",
+    "level": 3,
+    "items": [
+     {
+      "id": 20693,
+      "name": "Phoenix"
+     },
+     {
+      "id": 23760,
+      "name": "Smolcano"
+     },
+     {
+      "id": 25602,
+      "name": "Tiny tempor"
+     },
+     {
+      "id": 26901,
+      "name": "Abyssal protector"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "title": "God books",
+    "level": 0,
+    "items": [
+     {
+      "id": 3840,
+      "name": "Holy book"
+     },
+     {
+      "id": 3842,
+      "name": "Unholy book"
+     },
+     {
+      "id": 3844,
+      "name": "Book of Balance"
+     },
+     {
+      "id": 12608,
+      "name": "Book of War"
+     }
+    ]
+   },
+   {
+    "title": "Godswords",
+    "level": 1,
+    "items": [
+     {
+      "id": 11802,
+      "name": "Armadyl godsword"
+     },
+     {
+      "id": 11804,
+      "name": "Bandos godsword"
+     },
+     {
+      "id": 11806,
+      "name": "Saradomin godsword"
+     },
+     {
+      "id": 11808,
+      "name": "Zamorak godsword"
+     }
+    ]
+   },
+   {
+    "title": "K'ril Tsutsaroth drops",
+    "level": 2,
+    "items": [
+     {
+      "id": 11824,
+      "name": "Zamorakian spear"
+     },
+     {
+      "id": 11791,
+      "name": "Staff of the Dead"
+     },
+     {
+      "id": 11787,
+      "name": "Steam battlestaff"
+     },
+     {
+      "id": 11816,
+      "name": "Zamorak hilt"
+     }
+    ]
+   },
+   {
+    "title": "General Graardor drops",
+    "level": 3,
+    "items": [
+     {
+      "id": 11832,
+      "name": "Bandos chestplate"
+     },
+     {
+      "id": 11834,
+      "name": "Bandos tassets"
+     },
+     {
+      "id": 11836,
+      "name": "Bandos boots"
+     },
+     {
+      "id": 11812,
+      "name": "Bandos hilt"
+     }
+    ]
+   }
+  ]
+ }
+]
